@@ -1,0 +1,103 @@
+schema_version: 1
+id: evt-2026-openai-fixed-petal-sunflowers
+slug: openai-fixed-petal-sunflowers
+
+title:
+  en: "OpenAI releases a claimed exponential bound for fixed-petal sunflowers"
+  zh-CN: "OpenAI 发布固定花瓣数 sunflower 猜想的指数界主张"
+
+dates:
+  event: '2026-11-24'
+  first_public_claim: '2026-11-24'
+  paper_release: '2026-11-24'
+  artifact_release: '2026-11-24'
+  independently_verified: null
+  added_to_chronicle: '2026-11-29'
+  last_updated: '2026-11-29'
+
+event_types: [discovery, proof, formalization]
+significance:
+  tier: H1
+  rationale:
+    en: "A fixed-base exponential bound for the Erdős–Rado sunflower problem would resolve a longstanding core conjecture in extremal combinatorics. The public manuscript and explicit Lean target make the claimed resolution a historically important release. The stronger dependence on petal count is distinct from the documented formal result."
+    zh-CN: "Erdős–Rado sunflower 问题的固定底数指数界将解决极值组合数学的长期核心猜想。公开手稿与明确 Lean 目标使主张发布具有历史重要性。更强的花瓣数依赖关系须与记录的形式结果区分。"
+mathematical_novelty:
+  type: new_result
+interfaces: [informal, formal]
+claim:
+  en: "OpenAI claims that for each fixed r at least 3, a family of more than B_r^k distinct sets of size at most k contains r sets with identical pairwise intersections. The documented Lean theorem concerns existence of a constant C_r with an exponential threshold for k-element sets; the paper's quantitative dependence of B_r on r is not formalized."
+  zh-CN: "OpenAI 主张对每个固定 r≥3，超过 B_r^k 个互异、大小至多 k 的集合必含 r 个两两交集相同的集合。记录的 Lean 定理针对 k 元集合族存在常数 C_r 的指数阈值；手稿中 B_r 关于 r 的定量依赖尚未形式化。"
+summary:
+  en: "The manuscript is part of the November 24 family 379 release and invokes the companion tensor-geometry theory. The formalization catalogue explicitly lists the fixed-base sunflower statement and distinguishes the unformalized stronger quantitative claim. Chronicle records the publication and formal artifact, not an independently verified proof or adjudication of mathematical novelty."
+  zh-CN: "手稿属于 11 月 24 日发布的第 379 成果族，调用配套张量几何理论。形式化目录明确列出固定底数 sunflower 命题，并区分尚未形式化的更强定量主张。Chronicle 记录发布及形式工件，不认定独立核验通过或自行裁决数学新颖性。"
+why_it_matters:
+  en: "The fixed-petal bound is qualitatively different from incremental estimates. The proof artifacts let specialists assess whether the formal theorem, dependencies and assumptions capture the familiar combinatorial conjecture."
+  zh-CN: "固定花瓣数的界与渐进改进估计具有不同意义。证明工件使专家能够审查形式定理、依赖和假设是否对应熟悉的组合猜想。"
+ai_role:
+  level: unclear
+  description:
+    en: "The repository attributes its mathematics manuscripts and proof artifacts to an unnamed internal OpenAI model. The exact individual discovery and formalization workflow is not separately disclosed."
+    zh-CN: "仓库将数学手稿和证明工件归于未公开内部 OpenAI 模型，未单独披露具体发现和形式化流程。"
+human_contribution:
+  description:
+    en: "OpenAI researchers curate and publish the collection and verification infrastructure; per-result human mathematical contributions and semantic review are not established."
+    zh-CN: "OpenAI 研究人员整理并发布成果库与核验基础设施；逐项成果的人类数学贡献和语义审查尚未确定。"
+systems: [openai-internal-math-model, lean]
+organizations: [openai]
+people: []
+problems: ["sunflower-conjecture"]
+methods: ["extremal-combinatorics","tensor-geometry","formal-verification"]
+verification:
+  evidence_level: E3
+  status: under_verification
+  formal_assurance: artifact_available
+  history:
+    - date: '2026-11-24'
+      status: under_verification
+      evidence_level: E3
+      note:
+        en: "The dated manuscripts and formal scope notes are public. The publisher lists Lean targets and limitations. No independent replay or specialist mathematical review established in this intake."
+        zh-CN: "带日期的手稿及形式范围说明已公开，发布方列出 Lean 目标及局限。本次未确认独立重放或专家数学审查。"
+sources:
+  - id: sunflower-bound
+    tier: S1
+    type: paper
+    title: "An exponential bound for sunflowers"
+    url: https://github.com/openai/math/blob/main/preprints/An-exponential-bound-for-sunflowers-November-24-2026/README.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+  - id: scope-openai-fixed-petal-sunflowers
+    tier: S1
+    type: formal_artifact
+    title: "OpenAI family 379 formalization scope"
+    url: https://github.com/openai/math/blob/main/lean/docs/379.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+  - id: history-openai-fixed-petal-sunflowers
+    tier: S2
+    type: official_announcement
+    title: "OpenAI release history — November 24"
+    url: https://github.com/openai/math/blob/main/history.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+artifacts:
+  - id: openai-fixed-petal-sunflowers-challenge
+    kind: proof
+    title: Lean Comparator challenge
+    url: https://github.com/openai/math/blob/main/lean/ComparatorChallenges/Sunflower.lean
+relationships:
+  predecessors: []
+  successors: []
+  related: [evt-2026-openai-math-release, evt-2026-openai-matrix-exponent-nine-fourths]
+timeline:
+  featured: true
+  significance: primary
+tags: [openai, lean, ai-generated-mathematics]
+editorial:
+  created_at: '2026-11-29'
+  last_reviewed: '2026-11-29'
+  reviewers: []
+corrections: []
