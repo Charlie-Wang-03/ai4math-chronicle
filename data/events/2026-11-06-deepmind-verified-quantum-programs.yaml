@@ -1,0 +1,178 @@
+schema_version: 1
+id: evt-2026-deepmind-verified-quantum-programs
+slug: deepmind-verified-quantum-programs
+
+title:
+  en: Gemini agents discover formally verified quantum programs
+  zh-CN: Gemini 智能体发现经 Lean 形式化验证的量子程序
+
+dates:
+  event: '2026-11-06'
+  first_public_claim: '2026-11-06'
+  paper_release: '2026-11-06'
+  artifact_release: null
+  independently_verified: null
+  added_to_chronicle: '2026-11-29'
+  last_updated: '2026-11-29'
+
+event_types: [discovery, system, formalization]
+
+significance:
+  tier: H2
+  rationale:
+    en: >-
+      The project couples multi-agent algorithm discovery with formal correctness and
+      resource specifications in a domain where classical execution cannot evaluate
+      many target instances. Its public reusable Lean library and verified-program
+      examples extend proof-guided discovery beyond executable-test-based search.
+      The evidence supports a field milestone, not an independently established
+      general quantum speedup or a field-wide historical turning point.
+    zh-CN: >-
+      该项目将多智能体算法发现与形式化正确性及资源规约结合，用于许多目标实例
+      无法通过经典计算执行评估的领域。公开的可复用 Lean 库与已验证程序实例
+      将证明引导的发现扩展到基于可执行测试的搜索之外。现有证据支持领域里程碑，
+      但尚不足以认定普适量子加速或整个 AI4Math 领域的历史转折。
+
+mathematical_novelty:
+  type: new_algorithm
+interfaces: [formal]
+
+claim:
+  en: >-
+    Shirobokov and colleagues report that Gemini 4 agent teams generated quantum
+    programs and Lean proofs of correctness and cost against formal specifications.
+    The revised preprint reports improvements over selected baselines in search,
+    arithmetic and several simulation tasks, including a 290-fold improvement for
+    a specified quantum arithmetic routine.
+  zh-CN: >-
+    Shirobokov 等作者报告 Gemini 4 智能体团队生成量子程序，并根据形式规约
+    在 Lean 中证明正确性及计算成本。修订预印本报告相对于特定基线在搜索、
+    算术和若干模拟任务上的改进，包括特定量子算术子程序的 290 倍改进。
+
+summary:
+  en: >-
+    The preprint first appeared on 6 November and was revised on 16 November.
+    On 23 November Google DeepMind announced the work and linked an open Lean
+    library, specifications and discovered solutions. The framework uses quantum
+    Hoare logic with classical variables and a resource-counting model. Agents
+    propose algorithms, check them formally and exchange results in shared notes
+    and periodic meetings. The reported gains are under the specified cost models,
+    not measured end-to-end hardware performance. The exact first public repository
+    date has not been established in this review.
+  zh-CN: >-
+    预印本于 11 月 6 日首次提交，11 月 16 日修订。Google DeepMind 于
+    11 月 23 日发布官方介绍，并链接公开的 Lean 库、规约及发现的解。
+    框架采用带经典变量的量子 Hoare 逻辑与资源计数模型。智能体提出算法、
+    进行形式检查，并通过共享笔记与定期会议交流结果。所报告的改进依赖
+    特定成本模型，并非真实硬件的端到端实测性能。本次未确定仓库首次公开的日期。
+
+why_it_matters:
+  en: >-
+    Formal checking provides an objective feedback mechanism for algorithm search
+    when running a candidate is computationally infeasible. Separating formal
+    specifications from candidate programs also exposes what the correctness and
+    resource claims actually cover.
+  zh-CN: >-
+    当直接执行候选算法在计算上不可行时，形式化检查为算法搜索提供客观反馈。
+    将形式规约与候选程序分离，也使正确性及资源主张的具体覆盖范围更易审查。
+
+ai_role:
+  level: human_ai_collaboration
+  description:
+    en: >-
+      Gemini 4 agents proposed, refined and formally verified candidate quantum
+      programs, sharing results across teams within a researcher-designed workflow.
+    zh-CN: >-
+      Gemini 4 智能体在研究人员设计的流程内提出、改进并形式化验证候选量子程序，
+      同时在团队之间共享成果。
+human_contribution:
+  description:
+    en: >-
+      Researchers designed the Lean framework and agent workflow, specified problems,
+      selected cost models and baselines, supervised progress and interpreted results.
+    zh-CN: >-
+      研究人员设计 Lean 框架与智能体流程、指定问题、选择成本模型及基线、
+      监督进度并解释结果。
+
+systems: [gemini, lean]
+organizations: [google-deepmind, google]
+people: []
+problems: [quantum-algorithm-design]
+methods: [formal-verification, algorithm-discovery, proof-synthesis]
+
+verification:
+  evidence_level: E3
+  status: under_verification
+  formal_assurance: machine_checked
+  history:
+    - date: '2026-11-06'
+      status: paper_released
+      evidence_level: E2
+      note:
+        en: The first preprint reports formally verified quantum program discovery.
+        zh-CN: 首版预印本报告形式化验证的量子程序发现。
+    - date: '2026-11-23'
+      status: under_verification
+      evidence_level: E3
+      note:
+        en: >-
+          The official announcement links public Lean specifications, framework
+          and discovered programs. Machine checking is reported by the authors;
+          Chronicle has not independently replayed or audited the cost assumptions.
+        zh-CN: >-
+          官方公告链接公开 Lean 规约、框架及发现的程序。机器检查由作者报告；
+          Chronicle 未独立重放或审计成本假设。
+
+sources:
+  - id: shirobokov-quantum-programs-preprint
+    tier: S1
+    type: paper
+    title: Discovering formally verified quantum programs with AI
+    url: https://arxiv.org/abs/2611.09822
+    primary: true
+    published_date: '2026-11-06'
+    accessed_at: '2026-11-29'
+  - id: deepmind-quantum-programs-announcement
+    tier: S2
+    type: official_announcement
+    title: Finding faster quantum algorithms with agents and formal verification
+    url: https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
+    primary: true
+    published_date: '2026-11-23'
+    accessed_at: '2026-11-29'
+  - id: deepmind-formal-quantum-computation
+    tier: S1
+    type: formal_artifact
+    title: Formal Quantum Computation Lean library and specifications
+    url: https://github.com/google-deepmind/formal-quantum-computation
+    primary: true
+    published_date: null
+    accessed_at: '2026-11-29'
+
+artifacts:
+  - id: formal-quantum-library
+    kind: code
+    title: Lean library and quantum program specifications
+    url: https://github.com/google-deepmind/formal-quantum-computation
+  - id: formal-quantum-discoveries
+    kind: proof
+    title: Discovered quantum programs and proofs
+    url: https://github.com/google-deepmind/formal-quantum-computation/tree/discoveries
+
+relationships:
+  predecessors: []
+  successors: []
+  related: [evt-2025-alphaevolve]
+
+timeline:
+  featured: false
+  significance: primary
+
+tags: [quantum-computing, lean, algorithm-discovery, agents, formal-verification]
+
+editorial:
+  created_at: '2026-11-29'
+  last_reviewed: '2026-11-29'
+  reviewers: []
+
+corrections: []
