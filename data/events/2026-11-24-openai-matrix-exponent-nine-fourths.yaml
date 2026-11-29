@@ -1,0 +1,111 @@
+schema_version: 1
+id: evt-2026-openai-matrix-exponent-nine-fourths
+slug: openai-matrix-exponent-nine-fourths
+
+title:
+  en: "OpenAI releases a claimed exact matrix multiplication exponent of 9/4 over every field"
+  zh-CN: "OpenAI 发布任意域矩阵乘法指数恰为 9/4 的证明主张"
+
+dates:
+  event: '2026-11-24'
+  first_public_claim: '2026-11-24'
+  paper_release: '2026-11-24'
+  artifact_release: '2026-11-24'
+  independently_verified: null
+  added_to_chronicle: '2026-11-29'
+  last_updated: '2026-11-29'
+
+event_types: [discovery, proof, formalization]
+significance:
+  tier: H1
+  rationale:
+    en: "An exact exponent claim, including a matching lower bound, would settle a central question in arithmetic complexity rather than incrementally improve an upper bound. The dated preprint and explicit formal statements make the release a major AI4Math episode, not a certification of the result."
+    zh-CN: "精确指数主张包含匹配下界，而非仅改进上界，涉及算术复杂度中的核心问题。带日期的手稿及明确形式命题使发布本身具有重大历史意义，但不构成结果认证。"
+mathematical_novelty:
+  type: new_result
+interfaces: [informal, formal]
+claim:
+  en: "OpenAI claims that the square matrix multiplication exponent is 9/4 over every field, with matching lower and upper bounds. Its Lean scope describes division-free programs computing formal polynomial identities, including over finite fields, and also states dual and rectangular exponent results."
+  zh-CN: "OpenAI 主张任意域上方阵乘法指数为 9/4，并给出匹配的上下界。其 Lean 范围说明针对计算形式多项式恒等式的无除法程序（包括有限域），还列出对偶及矩形指数结果。"
+summary:
+  en: "The manuscript is part of family 379, whose tensor-geometry framework underlies the matrix bound and several complexity and combinatorics papers. The official 24 November history lists seven manuscripts in this family. The README distinguishes broader manuscript claims from the exact formal circuit model; the formal scope and Comparator targets are publicly available."
+  zh-CN: "该手稿属于第 379 成果族，其张量几何框架支撑矩阵乘法界及多篇复杂度与组合数学论文。11 月 24 日官方历史列出该族七篇手稿。README 区分较广的手稿主张和精确形式电路模型；形式化范围及 Comparator 目标已公开。"
+why_it_matters:
+  en: "A matching exponent lower bound is a qualitatively different milestone from faster algorithms alone. The available statements allow specialists to test whether the model and lower-bound argument match conventional arithmetic complexity."
+  zh-CN: "匹配的指数下界与单纯更快的算法有本质区别。公开命题使专家能够检查模型和下界论证是否符合通常的算术复杂度定义。"
+ai_role:
+  level: unclear
+  description:
+    en: "OpenAI describes the mathematics collection as produced by an unnamed internal model; the exact per-manuscript discovery workflow and division of labour are not disclosed in the inspected release records."
+    zh-CN: "OpenAI 将数学成果库描述为由未公开内部模型产生；本次查阅的发布记录未披露逐篇手稿的具体发现流程及分工。"
+human_contribution:
+  description:
+    en: "OpenAI researchers curate the release, publish manuscripts and maintain formalization and verification infrastructure. The precise individual human mathematical contributions have not been established."
+    zh-CN: "OpenAI 研究人员整理发布、公开手稿及维护形式化与核验基础设施。具体个人的人类数学贡献尚未确定。"
+systems: [openai-internal-math-model, lean]
+organizations: [openai]
+people: []
+problems: ["matrix-multiplication-exponent"]
+methods: ["algebraic-complexity","tensor-geometry","formal-verification"]
+verification:
+  evidence_level: E3
+  status: under_verification
+  formal_assurance: artifact_available
+  history:
+    - date: '2026-11-24'
+      status: under_verification
+      evidence_level: E3
+      note:
+        en: "Dated manuscripts, formal scope and Comparator targets are public. Publisher describes formal results; no independent replay, semantic audit or specialist acceptance established in this review."
+        zh-CN: "带日期手稿、形式范围及 Comparator 目标已公开。发布方说明形式结果；本次未确认独立重放、语义审计或专家接受。"
+sources:
+  - id: matrix-exponent
+    tier: S1
+    type: paper
+    title: "The matrix multiplication exponent is nine fourths"
+    url: https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+  - id: tensor-geometry
+    tier: S1
+    type: paper
+    title: "Euclidean geometry in the asymptotic spectrum of tensors"
+    url: https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/README.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+  - id: formal-scope-openai-matrix-exponent-nine-fourths
+    tier: S1
+    type: formal_artifact
+    title: "OpenAI Lean formalization scope"
+    url: https://github.com/openai/math/blob/main/lean/docs/107.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+  - id: release-history-openai-matrix-exponent-nine-fourths
+    tier: S2
+    type: official_announcement
+    title: "OpenAI mathematics release history — November 24 entry"
+    url: https://github.com/openai/math/blob/main/history.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+artifacts:
+  - id: openai-matrix-exponent-nine-fourths-challenge
+    kind: proof
+    title: Lean Comparator challenge
+    url: https://github.com/openai/math/blob/main/lean/ComparatorChallenges/MatrixExponent.lean
+relationships:
+  predecessors: []
+  successors: []
+  related: ["evt-2026-openai-math-release","evt-2026-matrix-multiplication-rank21"]
+timeline:
+  featured: true
+  significance: primary
+tags: [openai, lean, ai-generated-mathematics]
+editorial:
+  created_at: '2026-11-29'
+  last_reviewed: '2026-11-29'
+  reviewers: []
+corrections: []
