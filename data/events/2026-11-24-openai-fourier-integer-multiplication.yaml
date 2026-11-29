@@ -1,0 +1,115 @@
+schema_version: 1
+id: evt-2026-openai-fourier-integer-multiplication
+slug: openai-fourier-integer-multiplication
+
+title:
+  en: "OpenAI claims sharp logarithmic exponents for Fourier transforms and integer multiplication"
+  zh-CN: "OpenAI 发布 Fourier 变换与整数乘法对数指数主张"
+
+dates:
+  event: '2026-11-24'
+  first_public_claim: '2026-11-24'
+  paper_release: '2026-11-24'
+  artifact_release: '2026-11-24'
+  independently_verified: null
+  added_to_chronicle: '2026-11-29'
+  last_updated: '2026-11-29'
+
+event_types: [discovery, proof, formalization]
+significance:
+  tier: H1
+  rationale:
+    en: "The claimed exact logarithmic exponent for finite Fourier circuits and linked uniform multitape multiplication algorithm address fundamental computational primitives. Unlike the September manuscript titles reporting power savings, the November releases specify matching bounds (conditional for integer multiplication). This historically significant release of claims warrants H1, not certification of an algorithm or a lower bound."
+    zh-CN: "有限 Fourier 电路精确对数指数及关联的统一多带整数乘法算法主张涉及基础计算原语。不同于 9 月手稿标题所述的指数改进，11 月版本给出匹配界（整数乘法下界有条件）。这一主张发布具有 H1 历史意义，但并非认证算法或下界。"
+mathematical_novelty:
+  type: new_result
+interfaces: [informal, formal]
+claim:
+  en: "OpenAI reports forward and inverse finite Fourier transforms with size of order n times a logarithmic factor of exponent 1/2 in the asymptotic exponent sense, for binary linear gates over admissible fields. It also claims a fixed deterministic multitape integer multiplier taking n(log n)^(1/2+o(1)) time and linear tape space; optimality of its logarithmic exponent is conditional on variable-count Weak ETH."
+  zh-CN: "OpenAI 报告在满足条件的域上、采用二元线性门的正逆有限 Fourier 变换具有 n 乘对数因子（渐近指数为 1/2）的电路复杂度。另主张固定确定性多带整数乘法机以 n(log n)^(1/2+o(1)) 时间及线性带空间运行；对数指数最优性以变量数版本的 Weak ETH 为条件。"
+summary:
+  en: "The two November 24 manuscripts belong to family 379 and cite a shared tensor-geometry framework. The formal scope for Fourier requires the appropriate primitive root of unity and invertible group order, and includes batched transforms. The multitape scope separates the unconditional upper bound from the conditional lower bound and leaves attainment of exponent exactly 1/2 open. Polynomial-multiplication lower bounds and division/square-root analogues are not all formalized. Earlier September editions concern related power savings; the date here records the new sharp-exponent release, not first work on those problems."
+  zh-CN: "11 月 24 日两篇手稿属于第 379 成果族，并引用共享张量几何框架。Fourier 形式范围要求相应本原单位根及群阶可逆，并包括批量变换。多带模型区分无条件上界和条件下界，且未解决指数恰取 1/2 时能否达到。多项式乘法下界及除法、平方根的类似结果并未全部形式化。9 月较早版本涉及相关指数改进；此处记录新的精确指数发布，而非首次研究这些问题。"
+why_it_matters:
+  en: "Formal linear-gate complexity is not measured runtime or a floating-point FFT benchmark. Reproducible semantic and kernel checks are essential, especially because the integer lower bound depends on a hardness assumption and the publisher has separately claimed ETH refutation."
+  zh-CN: "形式线性门复杂度不是实测运行时间或浮点 FFT 基准。可复现的语义与内核核验至关重要，特别是整数乘法下界依赖困难性假设，而发布方另有 ETH 反驳主张。"
+ai_role:
+  level: unclear
+  description:
+    en: "The repository attributes its mathematics manuscripts and proof artifacts to an unnamed internal OpenAI model. The exact individual discovery and formalization workflow is not separately disclosed."
+    zh-CN: "仓库将数学手稿和证明工件归于未公开内部 OpenAI 模型，未单独披露具体发现和形式化流程。"
+human_contribution:
+  description:
+    en: "OpenAI researchers curate and publish the collection and verification infrastructure; per-result human mathematical contributions and semantic review are not established."
+    zh-CN: "OpenAI 研究人员整理并发布成果库与核验基础设施；逐项成果的人类数学贡献和语义审查尚未确定。"
+systems: [openai-internal-math-model, lean]
+organizations: [openai]
+people: []
+problems: ["finite-fourier-transform-complexity","integer-multiplication-complexity"]
+methods: ["linear-circuits","multitape-turing-machines","formal-verification"]
+verification:
+  evidence_level: E3
+  status: under_verification
+  formal_assurance: artifact_available
+  history:
+    - date: '2026-11-24'
+      status: under_verification
+      evidence_level: E3
+      note:
+        en: "The dated manuscripts and formal scope notes are public. The publisher lists Lean targets and limitations. No independent replay or specialist mathematical review established in this intake."
+        zh-CN: "带日期的手稿及形式范围说明已公开，发布方列出 Lean 目标及局限。本次未确认独立重放或专家数学审查。"
+sources:
+  - id: fourier-exponent
+    tier: S1
+    type: paper
+    title: "The logarithmic exponent of finite Fourier transforms"
+    url: https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/README.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+  - id: integer-exponent
+    tier: S1
+    type: paper
+    title: "The logarithmic exponent of integer multiplication on tapes"
+    url: https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/README.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+  - id: scope-openai-fourier-integer-multiplication
+    tier: S1
+    type: formal_artifact
+    title: "OpenAI family 379 formalization scope"
+    url: https://github.com/openai/math/blob/main/lean/docs/379.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+  - id: history-openai-fourier-integer-multiplication
+    tier: S2
+    type: official_announcement
+    title: "OpenAI release history — November 24"
+    url: https://github.com/openai/math/blob/main/history.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+artifacts:
+  - id: openai-fourier-integer-multiplication-challenge
+    kind: proof
+    title: Lean Comparator challenge
+    url: https://github.com/openai/math/blob/main/lean/ComparatorChallenges/ExactFourier.lean
+  - id: openai-fourier-integer-multiplication-multitape-challenge
+    kind: proof
+    title: Lean multiplication algorithm challenge
+    url: https://github.com/openai/math/blob/main/lean/ComparatorChallenges/NearSquareRootMultiplication.lean
+relationships:
+  predecessors: []
+  successors: []
+  related: [evt-2026-openai-math-release, evt-2026-openai-matrix-exponent-nine-fourths]
+timeline:
+  featured: true
+  significance: primary
+tags: [openai, lean, ai-generated-mathematics]
+editorial:
+  created_at: '2026-11-29'
+  last_reviewed: '2026-11-29'
+  reviewers: []
+corrections: []
