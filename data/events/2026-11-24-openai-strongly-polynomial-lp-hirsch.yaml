@@ -1,0 +1,115 @@
+schema_version: 1
+id: evt-2026-openai-strongly-polynomial-lp-hirsch
+slug: openai-strongly-polynomial-lp-hirsch
+
+title:
+  en: "OpenAI releases claimed strongly polynomial linear programming and polynomial Hirsch counterexamples"
+  zh-CN: "OpenAI 发布强多项式时间线性规划与多项式 Hirsch 猜想反例主张"
+
+dates:
+  event: '2026-11-24'
+  first_public_claim: '2026-11-24'
+  paper_release: '2026-11-24'
+  artifact_release: '2026-11-24'
+  independently_verified: null
+  added_to_chronicle: '2026-11-29'
+  last_updated: '2026-11-29'
+
+event_types: [discovery, proof, formalization]
+significance:
+  tier: H1
+  rationale:
+    en: "The two connected family 380 manuscripts address Smale's ninth problem and the polynomial Hirsch conjecture, central questions about optimization complexity and polytope geometry. Concrete formal targets make this a historically important release of claims rather than a generic model benchmark."
+    zh-CN: "第 380 成果族两篇关联手稿分别针对 Smale 第九问题及多项式 Hirsch 猜想，涉及优化复杂度及多面体几何的核心问题。明确的形式目标使这次主张发布具有历史重要性，而非普通模型基准成绩。"
+mathematical_novelty:
+  type: new_result
+interfaces: [informal, formal]
+claim:
+  en: "OpenAI reports a deterministic strongly polynomial algorithm for linear programming with arbitrary real coefficients and a superpolynomial graph-diameter family of bounded simple rational polytopes. The documented Lean algorithm scope is rational inputs with at least one variable and constraint, fixed rational RAM programs, dimension-polynomial instruction count and input-polynomial bit lengths; the documented Hirsch target is rational simple polytopes."
+  zh-CN: "OpenAI 报告任意实系数线性规划的确定性强多项式算法，以及有界简单有理多面体的超多项式图直径族。记录的 Lean 算法范围是至少一变量一约束的有理输入、固定有理 RAM 程序、关于维度的多项式指令数及关于输入长度的多项式位长度；Hirsch 形式目标为有理简单多面体。"
+summary:
+  en: "The 24 November history identifies two linked papers as family 380. The first manuscript reports optimization and feasibility certificates; the second reports diameter bounds exceeding each fixed polynomial in facet count. Public scope notes identify the separate Lean Comparator challenges and do not equate the broader real-coefficient manuscript claim with the rational formal theorem."
+  zh-CN: "11 月 24 日发布历史将这两篇关联论文列为第 380 成果族。第一篇报告优化与可行性证书，第二篇报告超过关于面数任意固定多项式的直径界。公开范围说明列出各自 Lean Comparator 目标，并不将较广的实系数手稿主张与有理形式定理等同。"
+why_it_matters:
+  en: "These claims would distinguish efficient optimization from the complexity of traversing polytope edges. Their release together supports historical scrutiny of both mathematical arguments and the exact computational model."
+  zh-CN: "这些主张将高效优化与沿多面体边行进的复杂度区分。共同发布便于从历史角度审查两个数学论证及其精确计算模型。"
+ai_role:
+  level: unclear
+  description:
+    en: "OpenAI describes the mathematics collection as produced by an unnamed internal model; the exact per-manuscript discovery workflow and division of labour are not disclosed in the inspected release records."
+    zh-CN: "OpenAI 将数学成果库描述为由未公开内部模型产生；本次查阅的发布记录未披露逐篇手稿的具体发现流程及分工。"
+human_contribution:
+  description:
+    en: "OpenAI researchers curate the release, publish manuscripts and maintain formalization and verification infrastructure. The precise individual human mathematical contributions have not been established."
+    zh-CN: "OpenAI 研究人员整理发布、公开手稿及维护形式化与核验基础设施。具体个人的人类数学贡献尚未确定。"
+systems: [openai-internal-math-model, lean]
+organizations: [openai]
+people: []
+problems: ["linear-programming","smales-ninth-problem","polynomial-hirsch-conjecture"]
+methods: ["optimization","polyhedral-geometry","formal-verification"]
+verification:
+  evidence_level: E3
+  status: under_verification
+  formal_assurance: artifact_available
+  history:
+    - date: '2026-11-24'
+      status: under_verification
+      evidence_level: E3
+      note:
+        en: "Dated manuscripts, formal scope and Comparator targets are public. Publisher describes formal results; no independent replay, semantic audit or specialist acceptance established in this review."
+        zh-CN: "带日期手稿、形式范围及 Comparator 目标已公开。发布方说明形式结果；本次未确认独立重放、语义审计或专家接受。"
+sources:
+  - id: strongly-polynomial-lp
+    tier: S1
+    type: paper
+    title: "Strongly polynomial linear programming"
+    url: https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+  - id: hirsch
+    tier: S1
+    type: paper
+    title: "Superpolynomial graph diameter of simple polytopes"
+    url: https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/README.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+  - id: formal-scope-openai-strongly-polynomial-lp-hirsch
+    tier: S1
+    type: formal_artifact
+    title: "OpenAI Lean formalization scope"
+    url: https://github.com/openai/math/blob/main/lean/docs/380.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+  - id: release-history-openai-strongly-polynomial-lp-hirsch
+    tier: S2
+    type: official_announcement
+    title: "OpenAI mathematics release history — November 24 entry"
+    url: https://github.com/openai/math/blob/main/history.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+artifacts:
+  - id: openai-strongly-polynomial-lp-hirsch-challenge
+    kind: proof
+    title: Lean Comparator challenge
+    url: https://github.com/openai/math/blob/main/lean/ComparatorChallenges/LinearProgramming.lean
+  - id: openai-strongly-polynomial-lp-hirsch-hirsch-challenge
+    kind: proof
+    title: Lean Hirsch Comparator challenge
+    url: https://github.com/openai/math/blob/main/lean/ComparatorChallenges/Hirsch.lean
+relationships:
+  predecessors: []
+  successors: []
+  related: ["evt-2026-openai-math-release"]
+timeline:
+  featured: true
+  significance: primary
+tags: [openai, lean, ai-generated-mathematics]
+editorial:
+  created_at: '2026-11-29'
+  last_reviewed: '2026-11-29'
+  reviewers: []
+corrections: []
