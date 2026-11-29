@@ -56,7 +56,7 @@ claim:
 summary:
   en: >-
     Anthropic published the Claude-credited manuscript and Lean development in commit
-    918c8e2778aee18b0283dc5a33ed39ab3cd63a96 on 23 November UTC. Its README explicitly
+    918c8e2 on 23 November UTC. Its README explicitly
     says AI models wrote both artifacts and no human mathematician had checked the
     proof; it documents statement comparison, axiom auditing and nanoda checking.
     OpenAI's dated manuscript and history likewise record public release on 23 November,
@@ -66,7 +66,7 @@ summary:
     public descriptions but has not independently replayed the developments or
     compared all formal definitions with the conventional complexity classes.
   zh-CN: >-
-    Anthropic 于 11 月 23 日 UTC 在提交 918c8e2778aee18b0283dc5a33ed39ab3cd63a96
+    Anthropic 于 11 月 23 日 UTC 在提交 918c8e2
     中公开署名 Claude 的手稿和 Lean 工程。README 明确指出两个工件均由 AI 模型
     编写，尚无人类数学家检查证明，并记录命题比对、公理审计及 nanoda 检查方法。
     OpenAI 的手稿和发布历史同样记录 11 月 23 日公开发布，历史另称结果于 11 月 6 日
