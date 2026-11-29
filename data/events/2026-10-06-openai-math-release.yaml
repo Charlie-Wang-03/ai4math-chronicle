@@ -13,7 +13,7 @@ dates:
   artifact_release: '2026-10-06'
   independently_verified: null
   added_to_chronicle: '2026-10-07'
-  last_updated: '2026-10-25'
+  last_updated: '2026-11-29'
 
 event_types:
 - discovery
@@ -75,9 +75,11 @@ summary:
     or OpenAI's process and characterized the release as the beginning of broader human
     understanding and community assessment. On 7 October, OpenAI withdrew three
     manuscripts after finding a sign error in one argument, repaired fourteen other
-    manuscripts and updated related citations. The current catalogue therefore contains
-    719 manuscripts in the same 372 families, and OpenAI reports that roughly 42% of
-    top-line results now have formalizations.
+    manuscripts and updated related citations. The October correction reduced the catalogue to 719 manuscripts in 372 families.
+    The 23–24 November release history records a VP–VNP manuscript and nine further
+    manuscripts in families 379–380. As inspected on 29 November, the current README
+    reports 730 manuscripts in 375 families and roughly 42% of top-line results formalized.
+    These later catalogue figures do not change the original release date or count.
   zh-CN: >-
     公开仓库包含总览、手稿索引、PDF 与源码、Lean 库与形式化目录、十个精选 reasoning
     summaries，以及保存公开版本历史的承诺。OpenAI 明确提醒部分未形式化结果可能存在问题，
@@ -212,6 +214,22 @@ verification:
         这些证据显著加强该成果族，但不能把包含 372 个异质成果族的 aggregate release 整体
         视为 independently verified。
 
+  - date: '2026-11-29'
+    status: under_verification
+    evidence_level: E3
+    note:
+      en: >-
+        The official history records the 23 November VP–VNP release and nine additional
+        manuscripts in two families on 24 November. The README accessed on 29 November
+        reports 730 manuscripts in 375 families. Preserve the initial 722/372 figures and
+        the October correction history; the new count is a later publisher-reported
+        snapshot, not evidence of independent verification of the whole corpus.
+      zh-CN: >-
+        官方历史记录 11 月 23 日 VP–VNP 发布及 24 日两成果族的九篇新增手稿。
+        11 月 29 日查阅 README 报告 730 篇手稿、375 个成果族。保留初始 722/372
+        数字及 10 月修订历史；新数字是发布方报告的后续快照，并不构成整个成果库
+        获独立核验的证据。
+
 sources:
 - id: openai-sharing-ai-progress-math-2026
   tier: S2
@@ -229,7 +247,7 @@ sources:
   url: https://github.com/openai/math
   primary: true
   published_date: '2026-10-06'
-  accessed_at: '2026-10-07'
+  accessed_at: '2026-11-29'
 
 - id: agmai-openai-release-2026
   tier: S2
@@ -247,7 +265,7 @@ sources:
   url: https://github.com/openai/math/blob/main/history.md
   primary: true
   published_date: '2026-10-07'
-  accessed_at: '2026-10-20'
+  accessed_at: '2026-11-29'
 
 - id: quanta-openai-quasi-rh-2026
   tier: S4
@@ -316,7 +334,7 @@ tags:
 
 editorial:
   created_at: '2026-10-07'
-  last_reviewed: '2026-10-25'
+  last_reviewed: '2026-11-29'
   reviewers:
   - Charlie-Wang-03
 
