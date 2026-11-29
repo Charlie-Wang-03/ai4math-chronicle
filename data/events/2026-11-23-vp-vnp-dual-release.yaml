@@ -1,0 +1,202 @@
+schema_version: 1
+id: evt-2026-vp-vnp-dual-release
+slug: anthropic-openai-vp-vnp-proof-claims
+
+title:
+  en: Anthropic and OpenAI release VP–VNP proof claims
+  zh-CN: Anthropic 与 OpenAI 同日发布 VP–VNP 证明主张
+
+dates:
+  event: '2026-11-23'
+  first_public_claim: '2026-11-23'
+  paper_release: '2026-11-23'
+  artifact_release: '2026-11-23'
+  independently_verified: null
+  added_to_chronicle: '2026-11-29'
+  last_updated: '2026-11-29'
+
+event_types: [discovery, proof, formalization]
+
+significance:
+  tier: H1
+  rationale:
+    en: >-
+      Two frontier AI research organizations publicly released inspectable manuscripts and
+      formal artifacts claiming separation of Valiant's central algebraic complexity
+      classes over every field on the same calendar date. The scope of the longstanding
+      conjecture and the concrete proof artifacts make the release itself a major
+      historical episode, independently of eventual mathematical acceptance. The record
+      does not decide priority, independence of discovery, or correctness.
+    zh-CN: >-
+      两家前沿 AI 研究机构同日公开可检查的数学手稿及形式化工件，主张在任意域上
+      分离 Valiant 代数复杂度理论的核心复杂度类。这一长期猜想的意义及可检查
+      的证明工件，使发布本身构成重大历史事件，与数学主张最终是否获接受相区分。
+      本记录不裁决优先权、发现过程的独立性或数学正确性。
+
+mathematical_novelty:
+  type: new_result
+interfaces: [formal, informal]
+
+claim:
+  en: >-
+    Anthropic attributes to an internal Claude research model a proof that VP is
+    properly contained in VNP and that VNP is not contained in the closure of VP,
+    with superpolynomial bounds for Hamiltonian cycle and, outside characteristic
+    two, permanent. OpenAI separately reports a border arithmetic circuit size
+    lower bound exp(Omega((log n)^(5/4))) for an explicit VNP family over every
+    field, with corresponding consequences for those polynomials. These are
+    publisher claims about algebraic complexity, not a solution of Boolean P versus NP.
+  zh-CN: >-
+    Anthropic 将 VP 严格包含于 VNP 且 VNP 不包含于 VP 的闭包这一证明主张
+    归于内部 Claude 研究模型，并报告 Hamiltonian cycle 多项式及特征不为
+    2 时 permanent 的超多项式下界。OpenAI 另报告在任意域上对显式 VNP 族的
+    border 算术电路规模下界 exp(Omega((log n)^(5/4)))，并给出对应多项式的推论。
+    这些是发布方的代数复杂度主张，并非布尔 P 与 NP 问题的解决。
+
+summary:
+  en: >-
+    Anthropic published the Claude-credited manuscript and Lean development in commit
+    918c8e2 on 23 November UTC. Its README explicitly
+    says AI models wrote both artifacts and no human mathematician had checked the
+    proof; it documents statement comparison, axiom auditing and nanoda checking.
+    OpenAI's dated manuscript and history likewise record public release on 23 November,
+    while the history attributes obtaining the result to 6 November. On 24 November,
+    OpenAI published family 379 papers that it says subsume its separation result.
+    These follow-ups are not separate proofs of priority. Chronicle inspected the
+    public descriptions but has not independently replayed the developments or
+    compared all formal definitions with the conventional complexity classes.
+  zh-CN: >-
+    Anthropic 于 11 月 23 日 UTC 在提交 918c8e2
+    中公开署名 Claude 的手稿和 Lean 工程。README 明确指出两个工件均由 AI 模型
+    编写，尚无人类数学家检查证明，并记录命题比对、公理审计及 nanoda 检查方法。
+    OpenAI 的手稿和发布历史同样记录 11 月 23 日公开发布，历史另称结果于 11 月 6 日
+    获得。11 月 24 日 OpenAI 发布第 379 成果族，称其中论文涵盖此前分离结果。
+    这些后续记录不构成独立优先权证明。Chronicle 已查阅公开说明，但未独立重放
+    两套工程或将全部形式定义与传统复杂度类逐项比对。
+
+why_it_matters:
+  en: >-
+    Valiant's VP and VNP concern efficient arithmetic circuits and algebraic
+    computation. Public formal artifacts for claimed superpolynomial lower bounds
+    make a long-standing central question accessible to reproducible scrutiny and
+    highlight the distinction between checking formal statements and settling
+    mathematical meaning, authorship and historical priority.
+  zh-CN: >-
+    Valiant 的 VP 和 VNP 研究高效算术电路及代数计算。针对所主张的超多项式
+    下界公开形式化工件，使长期核心问题可以接受可复现的审查，也凸显形式命题
+    检查与数学语义、作者归属及历史优先权裁决之间的区别。
+
+ai_role:
+  level: unclear
+  description:
+    en: >-
+      Anthropic explicitly credits an internal Claude model with discovery and AI
+      models with writing the manuscript and formal proof. OpenAI publishes its
+      manuscript under institutional authorship in its AI-generated mathematics
+      collection. The precise workflows, degree of autonomy and relationship between
+      the two discoveries have not been independently established.
+    zh-CN: >-
+      Anthropic 明确将发现归于内部 Claude 模型，并将手稿及形式证明编写归于 AI 模型。
+      OpenAI 在其 AI 生成数学成果库中以机构署名发布手稿。具体工作流程、自主程度及
+      两项发现之间的关系尚未获得独立确认。
+
+human_contribution:
+  description:
+    en: >-
+      The organizations curate and publish the artifacts and their verification
+      instructions. Anthropic explicitly disclaims human mathematical checking;
+      the precise human contributions to OpenAI's individual result and to statement
+      selection and review are not established by the inspected release records.
+    zh-CN: >-
+      两家机构整理并发布工件及核验说明。Anthropic 明确说明尚无人类数学家检查；
+      所查发布记录未确定 OpenAI 此项成果的具体人类贡献，以及命题选择和审查中的
+      人类分工。
+
+systems: [claude-research, openai-internal-math-model, lean]
+organizations: [anthropic, openai]
+people: []
+problems: [vp-vnp, arithmetic-circuit-lower-bounds]
+methods: [algebraic-complexity, formal-verification]
+
+verification:
+  evidence_level: E3
+  status: under_verification
+  formal_assurance: artifact_available
+  history:
+    - date: '2026-11-23'
+      status: under_verification
+      evidence_level: E3
+      note:
+        en: >-
+          Both publishers made manuscripts and Lean artifacts available. Anthropic
+          documents CI checking and explicitly flags semantic and human-review limits.
+          No independent replay, complete semantic comparison or priority judgment
+          is established in this record.
+        zh-CN: >-
+          两家发布方均提供手稿与 Lean 工件。Anthropic 记录 CI 核验方法并明确
+          语义及人类审查的限制。本记录不确认独立重放、完整语义比对或优先权裁决。
+    - date: '2026-11-29'
+      status: under_verification
+      evidence_level: E3
+      note:
+        en: >-
+          The 24 November OpenAI release describes stronger circuit bounds and a
+          hierarchy result subsuming its 23 November manuscript. Retain the original
+          publication date and distinguish this follow-up from independent corroboration.
+        zh-CN: >-
+          OpenAI 11 月 24 日发布记录称更强电路下界及层级结果涵盖 23 日手稿。
+          保留原公开日期，将此后续发布与独立佐证区分。
+
+sources:
+  - id: anthropic-vp-vnp-release
+    tier: S1
+    type: formal_artifact
+    title: VP ≠ VNP over every field — dated source commit
+    url: https://github.com/anthropics/formal-math/tree/918c8e2778aee18b0283dc5a33ed39ab3cd63a96/vp-vnp
+    primary: true
+    published_date: '2026-11-23'
+    accessed_at: '2026-11-29'
+  - id: openai-vp-vnp-preprint
+    tier: S1
+    type: paper
+    title: VP and VNP are different — November 23 edition
+    url: https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026
+    primary: true
+    published_date: '2026-11-23'
+    accessed_at: '2026-11-29'
+  - id: openai-vp-vnp-history
+    tier: S2
+    type: official_announcement
+    title: OpenAI mathematics release history — November 23 and 24 entries
+    url: https://github.com/openai/math/blob/main/history.md
+    primary: true
+    published_date: '2026-11-24'
+    accessed_at: '2026-11-29'
+
+artifacts:
+  - id: claude-vp-vnp-lean
+    kind: proof
+    title: Claude-credited paper and Lean development
+    url: https://github.com/anthropics/formal-math/tree/918c8e2778aee18b0283dc5a33ed39ab3cd63a96/vp-vnp
+  - id: openai-vp-vnp-lean
+    kind: proof
+    title: OpenAI Lean class-separation statement and proof
+    url: https://github.com/openai/math/blob/main/lean/OAI/Computability/VPVNP/ClassSeparation.lean
+
+relationships:
+  predecessors: []
+  successors: []
+  related: [evt-2026-openai-math-release, evt-2026-claude-3sum-apsp]
+
+timeline:
+  featured: true
+  significance: primary
+
+tags: [algebraic-complexity, vp-vnp, claude, openai, lean]
+
+editorial:
+  created_at: '2026-11-29'
+  last_reviewed: '2026-11-29'
+  reviewers: []
+
+corrections: []
