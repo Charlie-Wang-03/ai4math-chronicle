@@ -212,6 +212,21 @@ verification:
           通过六个内核，但该次运行未使用 Comparator 沙箱。更高的事件级核验
           状态须由可信维护者批准。
 
+    - date: '2026-12-02'
+      status: partially_verified
+      evidence_level: E4
+      note:
+        en: >-
+          Olga Holtz's preprint derives RH from a remaining weighted inert-prime
+          estimate and reformulates the arithmetic problem in the iterated-theta-lift
+          construction. It expressly does not derive the bound for the signed
+          finite-place contribution. This is partial human-oriented exposition,
+          not a complete independent mathematical proof.
+        zh-CN: >-
+          Olga Holtz 的预印本从尚待建立的加权惰性素数估计推导 RH，
+          并重新表述迭代 theta lift 构造中的算术问题。文中明确未推导
+          有符号有限位贡献的界。这是面向人类理解的部分说明，并非完整独立数学证明。
+
     - date: '2026-12-04'
       status: partially_verified
       evidence_level: E4
@@ -227,6 +242,14 @@ verification:
           评估进程的说明，不代表奖项认定或新的内核重放。
 
 sources:
+  - id: holtz-rh-human-exposition-dec02
+    tier: S3
+    type: independent_analysis
+    title: Olga Holtz — The Riemann Hypothesis for humans
+    url: https://arxiv.org/abs/2612.03144
+    primary: false
+    published_date: '2026-12-02'
+    accessed_at: '2026-12-06'
   - id: clay-millennium-update-dec04
     tier: S2
     type: official_announcement
