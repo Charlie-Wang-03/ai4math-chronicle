@@ -1,0 +1,92 @@
+schema_version: 1
+id: evt-2026-claude-hilbert-invariant-subspace
+slug: claude-hilbert-invariant-subspace
+title:
+  en: "Claude releases a Hilbert invariant subspace counterexample claim"
+  zh-CN: "Claude 发布 Hilbert 空间不变子空间问题反例主张"
+dates:
+  event: '2026-12-02'
+  first_public_claim: '2026-12-02'
+  paper_release: '2026-12-02'
+  artifact_release: '2026-12-02'
+  independently_verified: null
+  added_to_chronicle: '2026-12-06'
+  last_updated: '2026-12-06'
+event_types: ["discovery","proof","formalization"]
+significance:
+  tier: H1
+  rationale:
+    en: "A counterexample on a separable infinite-dimensional complex Hilbert space would resolve a central longstanding operator-theory problem, unlike known counterexamples on general Banach spaces. The public manuscript and formal development make the release itself historically significant."
+    zh-CN: "可分无限维复 Hilbert 空间的反例将解决算子理论长期核心问题，与一般 Banach 空间已知反例不同。公开手稿与形式化工程使发布本身具有历史意义。"
+mathematical_novelty:
+  type: new_result
+interfaces: ["informal","formal"]
+claim:
+  en: "Anthropic reports a bounded contraction on complex l² whose only closed invariant subspaces are zero and the whole space."
+  zh-CN: "Anthropic 报告复 l² 上存在有界压缩算子，其闭不变子空间仅有零空间与全空间。"
+summary:
+  en: "The publisher's December 2 commit 9d13dac contains a paper and Lean development. Anthropic researchers report reading the argument and improving its presentation with Claude. The main-branch Lean projects workflow reports success; this is publisher-side checking, not external replay. Chronicle has not checked the mathematical argument or all formal definitions."
+  zh-CN: "发布方 12 月 2 日提交 9d13dac 提供手稿与 Lean 工程。Anthropic 研究人员自述阅读论证并与 Claude 改进表述。主分支 Lean projects 工作流报告成功；这是发布方核验而非外部重放。Chronicle 未检查数学论证或全部形式定义。"
+why_it_matters:
+  en: "The distinction between a Hilbert-space counterexample and a general Banach-space example is central to the significance and requires specialist scrutiny."
+  zh-CN: "Hilbert 空间反例与一般 Banach 空间反例的区别是历史意义的核心，需要专家审查。"
+ai_role:
+  level: unclear
+  description:
+    en: "Anthropic credits an internal Claude research model with discovery and the paper and Lean formalization."
+    zh-CN: "Anthropic 将发现、手稿及 Lean 形式化归于内部 Claude 研究模型。"
+human_contribution:
+  description:
+    en: "Anthropic researchers report reading and confirming the paper's argument and working with Claude on presentation; they are not independent reviewers."
+    zh-CN: "Anthropic 研究人员自述阅读并确认手稿论证、与 Claude 改进表述；他们并非独立审查者。"
+systems: ["claude-research","lean"]
+organizations: ["anthropic"]
+people: []
+problems: ["hilbert-invariant-subspace-problem"]
+methods: ["operator-theory","formal-verification"]
+verification:
+  evidence_level: E3
+  status: under_verification
+  formal_assurance: artifact_available
+  history:
+    - date: '2026-12-02'
+      status: under_verification
+      evidence_level: E3
+      note:
+        en: "Published paper and Lean artifact with publisher-reported human reading and CI; no independent replay or semantic audit established."
+        zh-CN: "公开手稿与 Lean 工件，发布方报告人类阅读及 CI；未确认独立重放或语义审计。"
+sources:
+  - id: claude-hilbert-invariant-subspace-source-1
+    tier: S1
+    type: formal_artifact
+    title: "Anthropic invariant subspace paper and Lean project"
+    url: https://github.com/anthropics/formal-math/tree/9d13dac5bac6f5906b044da4b0d7fb114271117b/isp-hilbert-spaces
+    primary: true
+    published_date: '2026-12-02'
+    accessed_at: '2026-12-06'
+  - id: claude-hilbert-invariant-subspace-source-2
+    tier: S2
+    type: official_announcement
+    title: "Anthropic Lean projects workflow"
+    url: https://github.com/anthropics/formal-math/actions/workflows/lean-projects.yml
+    primary: true
+    published_date: '2026-12-02'
+    accessed_at: '2026-12-06'
+artifacts:
+  - id: claude-hilbert-invariant-subspace-artifact-1
+    kind: proof
+    title: "Paper and Lean development"
+    url: https://github.com/anthropics/formal-math/tree/9d13dac5bac6f5906b044da4b0d7fb114271117b/isp-hilbert-spaces
+relationships:
+  predecessors: []
+  successors: []
+  related: []
+timeline:
+  featured: true
+  significance: primary
+tags: ["claude","lean","operator-theory"]
+editorial:
+  created_at: '2026-12-06'
+  last_reviewed: '2026-12-06'
+  reviewers: []
+corrections: []
