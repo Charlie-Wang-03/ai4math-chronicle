@@ -23,7 +23,7 @@ mathematical_novelty:
 interfaces: ["informal","formal"]
 claim:
   en: "OpenAI claims the existence of smooth homotopy four-spheres not diffeomorphic to the standard four-sphere, with related exotic four-ball, gauge-theoretic and skein-theoretic results. Its formal scope reports a proof of negation of the smooth four-dimensional conjecture."
-  zh-CN: "OpenAI 主张存在与标准四维球面不同胚（光滑意义）的光滑同伦四维球面，并报告关联的 exotic 四维球、规范理论与 skein 理论结果。形式化说明称证明了光滑四维猜想的否定。"
+  zh-CN: "OpenAI 主张存在与标准四维球面不微分同胚的光滑同伦四维球面，并报告关联的 exotic 四维球、规范理论与 skein 理论结果。形式化说明称证明了光滑四维猜想的否定。"
 summary:
   en: "OpenAI dates the six family 381 manuscripts to December 4; the accompanying Git commit 14ea6ca is dated December 5 UTC. The formal scope explicitly says the Lean argument differs from the papers, using torus fillings and a nonabelian monopole count. The public Comparator challenge is a target statement, not independent proof acceptance. No external replay or specialist semantic audit established."
   zh-CN: "OpenAI 将第 381 成果族六篇手稿标为 12 月 4 日版；对应 Git 提交 14ea6ca 为 UTC 12 月 5 日。形式化说明明确称 Lean 论证与手稿不同，使用环面填充及非阿贝尔 monopole 计数。公开 Comparator Challenge 是目标命题，不代表独立证明接受。未确认外部重放或专家语义审计。"
