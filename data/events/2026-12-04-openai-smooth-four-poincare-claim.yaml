@@ -1,0 +1,100 @@
+schema_version: 1
+id: evt-2026-openai-smooth-four-poincare-claim
+slug: openai-smooth-four-poincare-claim
+title:
+  en: "OpenAI releases smooth four-dimensional Poincaré counterexample claims"
+  zh-CN: "OpenAI 发布光滑四维 Poincaré 猜想反例主张"
+dates:
+  event: '2026-12-04'
+  first_public_claim: '2026-12-04'
+  paper_release: '2026-12-04'
+  artifact_release: '2026-12-04'
+  independently_verified: null
+  added_to_chronicle: '2026-12-06'
+  last_updated: '2026-12-06'
+event_types: ["discovery","proof","formalization"]
+significance:
+  tier: H1
+  rationale:
+    en: "The smooth four-dimensional Poincaré conjecture is a central open question of low-dimensional topology, distinct from the topological four-dimensional and three-dimensional Poincaré theorems. Public manuscripts and a formal target are historically significant even before mathematical acceptance."
+    zh-CN: "光滑四维 Poincaré 猜想是低维拓扑核心未决问题，有别于拓扑四维及三维 Poincaré 定理。公开手稿与形式目标本身具有历史意义，不以数学界接受为前提。"
+mathematical_novelty:
+  type: new_result
+interfaces: ["informal","formal"]
+claim:
+  en: "OpenAI claims the existence of smooth homotopy four-spheres not diffeomorphic to the standard four-sphere, with related exotic four-ball, gauge-theoretic and skein-theoretic results. Its formal scope reports a proof of negation of the smooth four-dimensional conjecture."
+  zh-CN: "OpenAI 主张存在与标准四维球面不同胚（光滑意义）的光滑同伦四维球面，并报告关联的 exotic 四维球、规范理论与 skein 理论结果。形式化说明称证明了光滑四维猜想的否定。"
+summary:
+  en: "OpenAI dates the six family 381 manuscripts to December 4; the accompanying Git commit 14ea6ca is dated December 5 UTC. The formal scope explicitly says the Lean argument differs from the papers, using torus fillings and a nonabelian monopole count. The public Comparator challenge is a target statement, not independent proof acceptance. No external replay or specialist semantic audit established."
+  zh-CN: "OpenAI 将第 381 成果族六篇手稿标为 12 月 4 日版；对应 Git 提交 14ea6ca 为 UTC 12 月 5 日。形式化说明明确称 Lean 论证与手稿不同，使用环面填充及非阿贝尔 monopole 计数。公开 Comparator Challenge 是目标命题，不代表独立证明接受。未确认外部重放或专家语义审计。"
+why_it_matters:
+  en: "This would distinguish smooth structures on a topological sphere in dimension four, with major consequences for four-manifold topology. The historical release is not an assertion that the conjecture is settled."
+  zh-CN: "若成立，将区分四维拓扑球面上的光滑结构，对四维流形拓扑具有重大意义。历史发布记录并不宣称猜想已经解决。"
+ai_role:
+  level: unclear
+  description:
+    en: "OpenAI publishes the result as part of its AI mathematics collection; specific model workflow and individual degree of autonomy are not established."
+    zh-CN: "OpenAI 在 AI 数学成果库发布该结果；具体模型工作流及逐项自主程度尚未确认。"
+human_contribution:
+  description:
+    en: "OpenAI curates the release and formal scope; the individual human mathematical contributions and independent specialist review are not established."
+    zh-CN: "OpenAI 整理发布及形式范围；逐项人类数学贡献与独立专家审查尚未确认。"
+systems: ["openai-internal-math-model","lean"]
+organizations: ["openai"]
+people: []
+problems: ["smooth-four-dimensional-poincare-conjecture"]
+methods: ["four-manifold-topology","formal-verification"]
+verification:
+  evidence_level: E3
+  status: under_verification
+  formal_assurance: artifact_available
+  history:
+    - date: '2026-12-04'
+      status: under_verification
+      evidence_level: E3
+      note:
+        en: "Dated manuscripts and formal scope publicly available; distinct Lean argument. No independent replay or conventional proof review established."
+        zh-CN: "带日期的手稿及形式范围公开；Lean 论证不同于手稿。未确认独立重放或常规证明审查。"
+sources:
+  - id: openai-smooth-four-poincare-claim-source-1
+    tier: S1
+    type: paper
+    title: "Exotic four-spheres detected by Khovanov homology"
+    url: https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md
+    primary: true
+    published_date: '2026-12-04'
+    accessed_at: '2026-12-06'
+  - id: openai-smooth-four-poincare-claim-source-2
+    tier: S1
+    type: formal_artifact
+    title: "Family 381 formalization scope"
+    url: https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/lean/docs/381.md
+    primary: true
+    published_date: '2026-12-04'
+    accessed_at: '2026-12-06'
+  - id: openai-smooth-four-poincare-claim-source-3
+    tier: S2
+    type: official_announcement
+    title: "OpenAI release history"
+    url: https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/history.md
+    primary: true
+    published_date: '2026-12-04'
+    accessed_at: '2026-12-06'
+artifacts:
+  - id: openai-smooth-four-poincare-claim-artifact-1
+    kind: proof
+    title: "Smooth Poincaré Comparator challenge"
+    url: https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/lean/ComparatorChallenges/SmoothPoincare.lean
+relationships:
+  predecessors: []
+  successors: []
+  related: ["evt-2026-openai-math-release"]
+timeline:
+  featured: true
+  significance: primary
+tags: ["openai","lean","topology"]
+editorial:
+  created_at: '2026-12-06'
+  last_reviewed: '2026-12-06'
+  reviewers: []
+corrections: []
