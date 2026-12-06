@@ -16,14 +16,14 @@ event_types: ["formalization","proof"]
 significance:
   tier: H2
   rationale:
-    en: "Formalizing Deligne's theorem for holomorphic eigenforms connects modular forms to geometric trace bounds and reuses the Stacks and Weil developments. This is a concrete field-level milestone in reusable formalization of classical mathematics, not a new solution of the classical conjecture."
-    zh-CN: "形式化 Deligne 关于全纯特征形式的定理，将模形式与几何迹估计相连接，复用 Stacks 与 Weil 工程。这是经典数学可复用形式化的领域里程碑，而非首次解决原猜想。"
+    en: "Formalizing Deligne's theorem for holomorphic cuspidal eigenforms connects modular forms to geometric trace bounds and reuses the Stacks and Weil developments. This is a concrete field-level milestone in reusable formalization of classical mathematics, not a new solution of the classical conjecture."
+    zh-CN: "形式化 Deligne 关于全纯尖点特征形式的定理，将模形式与几何迹估计相连接，复用 Stacks 与 Weil 工程。这是经典数学可复用形式化的领域里程碑，而非首次解决原猜想。"
 mathematical_novelty:
   type: formalization_of_known_result
 interfaces: ["formal"]
 claim:
-  en: "Axiom reports a Lean proof of |a(p)| ≤ 2 p^((k−1)/2) for normalized holomorphic Hecke eigenforms of integer weight k ≥ 2, arbitrary level and character, at primes not dividing the level."
-  zh-CN: "Axiom 报告 Lean 证明：整数权 k≥2、任意水平及特征的归一化全纯 Hecke 特征形式，在不整除水平的素数 p 处满足 |a(p)|≤2p^((k−1)/2)。"
+  en: "Axiom reports a Lean proof of |a(p)| ≤ 2 p^((k−1)/2) for normalized holomorphic cuspidal Hecke eigenforms of integer weight k ≥ 2, arbitrary level and character, at primes not dividing the level."
+  zh-CN: "Axiom 报告 Lean 证明：整数权 k≥2、任意水平及特征的归一化全纯 Hecke 尖点特征形式，在不整除水平的素数 p 处满足 |a(p)|≤2p^((k−1)/2)。"
 summary:
   en: "The historical event recorded is the dated November 30 official announcement. The repository history contains a November 11 source commit and a November 29 technical-report commit dd91d58; earliest public accessibility of the source commit is not established here. The project describes a trace-comparison route using families of elliptic curves and provides a Mathlib-only challenge. No outside clean rebuild or complete semantic audit established."
   zh-CN: "本条历史事件为有明确日期的 11 月 30 日官方公告。仓库历史包含 11 月 11 日源码提交及 11 月 29 日技术报告提交 dd91d58；尚未确认早期源码提交首次公开可访问的时间。工程描述通过椭圆曲线族比较迹的路线，并提供仅依赖 Mathlib 的 Challenge。未确认外部干净重建或完整语义审计。"
