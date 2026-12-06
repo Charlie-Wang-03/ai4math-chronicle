@@ -1,0 +1,84 @@
+schema_version: 1
+id: evt-2026-claude-lattice-research-papers
+slug: claude-lattice-research-papers
+title:
+  en: "Anthropic releases four Claude lattice research papers with Lean"
+  zh-CN: "Anthropic 发布四篇 Claude 格问题研究手稿及 Lean 工件"
+dates:
+  event: '2026-11-30'
+  first_public_claim: '2026-11-30'
+  paper_release: '2026-11-30'
+  artifact_release: '2026-11-30'
+  independently_verified: null
+  added_to_chronicle: '2026-12-06'
+  last_updated: '2026-12-06'
+event_types: ["discovery","proof","formalization"]
+significance:
+  tier: H2
+  rationale:
+    en: "The papers address longstanding connections among lattice problems, computational complexity and cryptographic foundations. A multi-paper formalization including explicit computational models is a field-level milestone, distinct from practical cryptanalytic performance."
+    zh-CN: "手稿涉及格问题、计算复杂度与密码学基础的长期关联。包含显式计算模型的多篇手稿形式化具有领域里程碑意义，不等同于现实密码分析性能。"
+mathematical_novelty:
+  type: new_result
+interfaces: ["formal","informal"]
+claim:
+  en: "Anthropic reports four papers on algorithms and reductions among lattice problems, including a quasi-polynomial quantum-complexity claim under stated parameter restrictions. The repository provides formal theorem targets and a defined quantum word-RAM model."
+  zh-CN: "Anthropic 报告四篇关于格问题算法与归约的手稿，包括在特定参数限制下的拟多项式量子复杂度主张。仓库提供形式定理目标及定义明确的量子 word-RAM 模型。"
+summary:
+  en: "The source commit 44431b0 is dated November 30 UTC. The README describes 132 main statements, additional detailed statements and Comparator instructions. It attributes discovery to an internal Claude research model and formalization to AI models. The stated complexity depends on its model and parameter regime; it is not evidence that deployed cryptographic systems have been broken. No independent replay or specialist review established."
+  zh-CN: "源码提交 44431b0 为 UTC 11 月 30 日。README 记录 132 条主要命题、更多细节命题和 Comparator 方法。发布方将发现归于内部 Claude 研究模型、形式化归于 AI 模型。所述复杂度依赖其计算模型和参数范围，不能作为现实密码系统已被攻破的证据。未确认独立重放或专业审阅。"
+why_it_matters:
+  en: "Formalizing algorithmic resource claims alongside mathematical reductions makes assumptions and computational semantics inspectable."
+  zh-CN: "同步形式化算法资源主张与数学归约，使计算语义及假设能够接受检查。"
+ai_role:
+  level: unclear
+  description:
+    en: "The release credits an internal Claude research model with discovering results and AI models with formalization."
+    zh-CN: "发布方将结果发现归于内部 Claude 研究模型、形式化归于 AI 模型。"
+human_contribution:
+  description:
+    en: "Anthropic curates and publishes the artifacts and checking instructions; per-result human proof checking is not established."
+    zh-CN: "Anthropic 整理发布工件及核验说明；逐项结果的人类证明审阅尚未确认。"
+systems: ["claude-research","lean"]
+organizations: ["anthropic"]
+people: []
+problems: ["lattice-problems","lattice-complexity"]
+methods: ["formal-verification","computational-complexity"]
+verification:
+  evidence_level: E3
+  status: under_verification
+  formal_assurance: artifact_available
+  history:
+    - date: '2026-11-30'
+      status: under_verification
+      evidence_level: E3
+      note:
+        en: "Public manuscripts and formal artifacts; the publisher documents Comparator and axiom checks. No outside independent replay or model-faithfulness audit established."
+        zh-CN: "手稿与形式工件公开；发布方记录 Comparator 与公理核验。未确认外部独立重放或计算模型忠实性审计。"
+sources:
+  - id: claude-lattice-research-papers-source-1
+    tier: S1
+    type: formal_artifact
+    title: "Four papers on lattices: a Lean 4 formalization"
+    url: https://github.com/anthropics/formal-math/tree/44431b0b294e191241f480adc840c811fda1f44e/lattices
+    primary: true
+    published_date: '2026-11-30'
+    accessed_at: '2026-12-06'
+artifacts:
+  - id: claude-lattice-research-papers-artifact-1
+    kind: proof
+    title: "Manuscripts and Lean formalization"
+    url: https://github.com/anthropics/formal-math/tree/44431b0b294e191241f480adc840c811fda1f44e/lattices
+relationships:
+  predecessors: []
+  successors: []
+  related: ["evt-2026-vp-vnp-dual-release"]
+timeline:
+  featured: true
+  significance: primary
+tags: ["claude","lean","complexity"]
+editorial:
+  created_at: '2026-12-06'
+  last_reviewed: '2026-12-06'
+  reviewers: []
+corrections: []
