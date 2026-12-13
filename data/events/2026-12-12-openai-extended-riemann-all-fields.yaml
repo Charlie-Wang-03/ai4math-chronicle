@@ -1,0 +1,110 @@
+schema_version: 1
+id: evt-2026-openai-extended-riemann-all-fields
+slug: openai-extended-riemann-all-fields
+title:
+  en: "OpenAI releases ERH proof claim for all number fields"
+  zh-CN: "OpenAI 发布任意数域 ERH 证明主张"
+dates:
+  event: '2026-12-12'
+  first_public_claim: '2026-12-12'
+  paper_release: '2026-12-12'
+  artifact_release: '2026-12-12'
+  independently_verified: null
+  added_to_chronicle: '2026-12-13'
+  last_updated: '2026-12-13'
+event_types: ["discovery","proof","formalization"]
+significance:
+  tier: H1
+  rationale:
+    en: "The scope extends from Dirichlet L-functions and previously claimed restricted-field ERH to Dedekind zeta functions of every number field, with independent checks of the published formal targets."
+    zh-CN: "该范围从 Dirichlet L 函数及此前限制数域的 ERH 主张拓展至任意数域的 Dedekind ζ 函数，并有公开形式目标的独立检查。"
+mathematical_novelty:
+  type: new_result
+interfaces: ["informal","formal"]
+claim:
+  en: "OpenAI claims every zero of the Dedekind zeta function of every number field in the open critical strip has real part one half; its formal scope also reports RH, primitive Dirichlet GRH and specified Hecke and Artin L-function results."
+  zh-CN: "OpenAI 主张任意数域的 Dedekind ζ 函数在开临界带内的零点实部均为二分之一；形式范围亦报告 RH、原始 Dirichlet 特征的 GRH 及指定 Hecke 与 Artin L 函数结果。"
+summary:
+  en: "The December 11 manuscript was announced December 12 as family 384. Sutherland's December 12 21:00 UTC report records both ExtendedRiemannHypothesis and HeckeArtin challenge groups passing all applicable checks, five headline theorems using only the three standard axioms, and complete module replay. These are the released challenge statements, not a specialist audit of the full paper or an adjudication of other ERH claims."
+  zh-CN: "12 月 11 日版手稿于 12 月 12 日作为第 384 成果族发布。Sutherland 于 UTC 12 月 12 日 21:00 报告 ExtendedRiemannHypothesis 和 HeckeArtin 两组 Challenge 全部适用检查通过，五条核心定理仅依赖三项标准公理，且逐模块重放通过。这是公开 Challenge 命题的核验，不是整篇手稿的专家审计，也不裁决其他 ERH 主张。"
+why_it_matters:
+  en: "The all-field statement has a materially broader scope than the prior totally-real and CM-field claim and supports a distinct historical event."
+  zh-CN: "任意数域的命题较此前全实数域与 CM 域主张具有实质更广的范围，支持独立历史事件。"
+ai_role:
+  level: unclear
+  description:
+    en: "OpenAI presents this family in its AI mathematics collection; the exact model and division of proof-generation work are not specified in the release history."
+    zh-CN: "OpenAI 在 AI 数学成果库发布该成果族；发布历史未明确逐项模型及证明生成分工。"
+human_contribution:
+  description:
+    en: "OpenAI curates the manuscripts and formal targets. Sutherland reports independent checks run with Claude Code; individual human mathematical proof contributions and specialist review are not established here."
+    zh-CN: "OpenAI 整理手稿与形式目标。Sutherland 报告借助 Claude Code 开展独立检查；逐项人类数学证明贡献与专家审阅范围尚未确认。"
+systems: ["openai-internal-math-model","lean"]
+organizations: ["openai"]
+people: []
+problems: ["extended-riemann-hypothesis","dedekind-zeta-functions"]
+methods: ["formal-verification","number-theory"]
+verification:
+  evidence_level: E4
+  status: partially_verified
+  formal_assurance: independently_replayed
+  history:
+    - date: '2026-12-12'
+      status: under_verification
+      evidence_level: E3
+      note:
+        en: "Public release and formal scope establish the attributed claims."
+        zh-CN: "公开发布及形式化范围确立归属明确的研究主张。"
+    - date: '2026-12-13'
+      status: partially_verified
+      evidence_level: E4
+      note:
+        en: "The December 11 manuscript was announced December 12 as family 384. Sutherland's December 12 21:00 UTC report records both ExtendedRiemannHypothesis and HeckeArtin challenge groups passing all applicable checks, five headline theorems using only the three standard axioms, and complete module replay. These are the released challenge statements, not a specialist audit of the full paper or an adjudication of other ERH claims. Chronicle does not decide mathematical correctness or priority."
+        zh-CN: "12 月 11 日版手稿于 12 月 12 日作为第 384 成果族发布。Sutherland 于 UTC 12 月 12 日 21:00 报告 ExtendedRiemannHypothesis 和 HeckeArtin 两组 Challenge 全部适用检查通过，五条核心定理仅依赖三项标准公理，且逐模块重放通过。这是公开 Challenge 命题的核验，不是整篇手稿的专家审计，也不裁决其他 ERH 主张。 Chronicle 不裁决数学正确性或优先权。"
+sources:
+  - id: openai-extended-riemann-all-fields-history
+    tier: S2
+    type: official_announcement
+    title: OpenAI release history
+    url: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026
+    primary: true
+    published_date: '2026-12-12'
+    accessed_at: '2026-12-13'
+  - id: openai-extended-riemann-all-fields-scope
+    tier: S1
+    type: formal_artifact
+    title: Family 384 Lean scope and linked manuscripts
+    url: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md
+    primary: true
+    published_date: '2026-12-12'
+    accessed_at: '2026-12-13'
+  - id: openai-extended-riemann-all-fields-mit
+    tier: S3
+    type: independent_analysis
+    title: Andrew Sutherland (MIT) verification records
+    url: https://math.mit.edu/~drew/erh/
+    primary: false
+    published_date: '2026-12-12'
+    accessed_at: '2026-12-13'
+artifacts:
+  - id: openai-extended-riemann-all-fields-formal-scope
+    kind: proof
+    title: Lean scope and Comparator targets
+    url: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md
+  - id: openai-extended-riemann-all-fields-verification
+    kind: supplement
+    title: Independent verification logs
+    url: https://math.mit.edu/~drew/erh/
+relationships:
+  predecessors: []
+  successors: []
+  related: ["evt-2026-claude-riemann-lean-claim","evt-2026-axiom-extended-riemann-totally-real"]
+timeline:
+  featured: true
+  significance: primary
+tags: ["openai","lean","number-theory"]
+editorial:
+  created_at: '2026-12-13'
+  last_reviewed: '2026-12-13'
+  reviewers: []
+corrections: []
