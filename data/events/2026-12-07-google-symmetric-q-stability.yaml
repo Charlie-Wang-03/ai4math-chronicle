@@ -1,0 +1,106 @@
+schema_version: 1
+id: evt-2026-google-symmetric-q-stability
+slug: google-symmetric-q-stability
+title:
+  en: "Gemini-assisted proof of symmetric q-stability on [1/2, 9]"
+  zh-CN: "Gemini 辅助对称 q-稳定性猜想的 [1/2, 9] 证明"
+dates:
+  event: '2026-12-07'
+  first_public_claim: '2026-12-07'
+  paper_release: '2026-12-07'
+  artifact_release: '2026-12-09'
+  independently_verified: null
+  added_to_chronicle: '2026-12-13'
+  last_updated: '2026-12-13'
+event_types: ["discovery","formalization"]
+significance:
+  tier: H1
+  rationale:
+    en: "The endpoint claims settle a central sharp-range conjecture for balanced Boolean noise stability and recover the balanced Courtade–Kumar inequality. The released billion-line proof and compositional verification architecture also mark a notable change in scale of AI-assisted mathematical proof production."
+    zh-CN: "两个端点主张解决平衡布尔函数噪声稳定性的核心尖锐区间猜想，并推出平衡情形的 Courtade–Kumar 不等式。十亿行量级的证明及组合式验证架构也构成 AI 辅助数学证明生产规模的历史性变化。"
+mathematical_novelty:
+  type: new_result
+interfaces: ["informal","formal"]
+claim:
+  en: "Javanmard, Mirrokni and Woodruff report sharp endpoint inequalities at q=1/2 and q=9 for balanced Boolean functions across all correlations, giving the symmetric q-stability range by interpolation and a limiting balanced Courtade–Kumar inequality."
+  zh-CN: "Javanmard、Mirrokni 与 Woodruff 报告平衡布尔函数在所有相关系数下 q=1/2 与 q=9 的尖锐端点不等式，通过插值推出对称 q-稳定性区间，并以极限推出平衡 Courtade–Kumar 不等式。"
+summary:
+  en: "The preprint appeared December 7 UTC; the v1.0.0 source release is dated December 9. The project reports 656,221 Lean files and approximately 1.782 billion lines, rebuilt from scratch with 30 compositional gate runs and only standard axioms for the gated theorems. The single-term full assembly was not elaborated owing to memory requirements. The formal claims concern the stated balanced setting, not the unrestricted Courtade–Kumar conjecture. No external full replay or specialist audit was established in this review."
+  zh-CN: "预印本于 UTC 12 月 7 日公开；v1.0.0 源码发布日期为 12 月 9 日。项目报告 656221 个 Lean 文件及约 17.82 亿行源码，经干净重建、30 次组合式门控检查，受检定理仅使用标准公理。受内存需求限制，单项完整组装未执行 elaboration。形式主张针对明确的平衡情形，不是无约束的 Courtade–Kumar 猜想。本次未确认外部完整重放或专家审计。"
+why_it_matters:
+  en: "The work links extremal Boolean function theory, information theory and formal certificate checking; compositional verification enables checking proofs that exceed a single process memory budget."
+  zh-CN: "该工作联系极值布尔函数理论、信息论及形式证书检查；组合式验证支持超过单进程内存预算的证明检查。"
+ai_role:
+  level: human_ai_collaboration
+  description:
+    en: "The paper's AI-use statement credits Gemini-4 models and Antigravity multi-agent orchestration with proof discovery, mathematical formulation, numerical auditing, Lean development and drafting."
+    zh-CN: "论文 AI 使用声明将证明发现、数学构造、数值审计、Lean 开发及写作辅助归于 Gemini-4 模型与 Antigravity 多智能体编排。"
+human_contribution:
+  description:
+    en: "The three named authors report directing the research and proof architecture, inspecting formal specifications, reviewing prose and implications, and accepting responsibility for the manuscript."
+    zh-CN: "三位署名作者报告负责研究方向、证明架构、形式规约检查及文稿与推论审阅，并承担论文责任。"
+systems: ["gemini","lean","mathlib"]
+organizations: ["google-research"]
+people: ["adel-javanmard","vahab-mirrokni","david-woodruff"]
+problems: ["symmetric-q-stability","balanced-courtade-kumar"]
+methods: ["formal-verification","interval-arithmetic","multi-agent-research"]
+verification:
+  evidence_level: E3
+  status: under_verification
+  formal_assurance: machine_checked
+  history:
+    - date: '2026-12-07'
+      status: under_verification
+      evidence_level: E2
+      note:
+        en: "Authors release preprint and AI-use statement."
+        zh-CN: "作者发布预印本及 AI 使用声明。"
+    - date: '2026-12-09'
+      status: under_verification
+      evidence_level: E3
+      note:
+        en: "Pinned release reports 30 successful compositional checks; single-term full assembly not elaborated. External replay not established."
+        zh-CN: "固定版本报告 30 次组合式检查成功；单项完整组装未执行 elaboration。外部重放尚未确认。"
+sources:
+  - id: q-stability-preprint
+    tier: S1
+    type: paper
+    title: A Proof of the Symmetric q-Stability Conjecture for Boolean Functions on [1/2,9]
+    url: https://arxiv.org/abs/2612.11578v1
+    primary: true
+    published_date: '2026-12-07'
+    accessed_at: '2026-12-13'
+  - id: q-stability-release
+    tier: S1
+    type: repository
+    title: Symmetric q-stability Lean release changelog
+    url: https://github.com/google-research/symmetric-q-stability-lean/blob/v1.0.0/CHANGELOG.md
+    primary: true
+    published_date: '2026-12-09'
+    accessed_at: '2026-12-13'
+  - id: q-stability-verification
+    tier: S1
+    type: formal_artifact
+    title: How to verify the Lean proof
+    url: https://github.com/google-research/symmetric-q-stability-lean/blob/v1.0.0/HOW_TO_VERIFY.md
+    primary: true
+    published_date: '2026-12-09'
+    accessed_at: '2026-12-13'
+artifacts:
+  - id: q-stability-lean
+    kind: proof
+    title: Lean proof release v1.0.0
+    url: https://github.com/google-research/symmetric-q-stability-lean/tree/v1.0.0
+relationships:
+  predecessors: []
+  successors: []
+  related: []
+timeline:
+  featured: true
+  significance: primary
+tags: ["lean","boolean-functions","information-theory"]
+editorial:
+  created_at: '2026-12-13'
+  last_reviewed: '2026-12-13'
+  reviewers: []
+corrections: []
