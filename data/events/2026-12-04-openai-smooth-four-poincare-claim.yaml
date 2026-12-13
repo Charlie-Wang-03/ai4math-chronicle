@@ -11,7 +11,7 @@ dates:
   artifact_release: '2026-12-04'
   independently_verified: null
   added_to_chronicle: '2026-12-06'
-  last_updated: '2026-12-06'
+  last_updated: '2026-12-13'
 event_types: ["discovery","proof","formalization"]
 significance:
   tier: H1
@@ -25,29 +25,29 @@ claim:
   en: "OpenAI claims the existence of smooth homotopy four-spheres not diffeomorphic to the standard four-sphere, with related exotic four-ball, gauge-theoretic and skein-theoretic results. Its formal scope reports a proof of negation of the smooth four-dimensional conjecture."
   zh-CN: "OpenAI 主张存在与标准四维球面不微分同胚的光滑同伦四维球面，并报告关联的 exotic 四维球、规范理论与 skein 理论结果。形式化说明称证明了光滑四维猜想的否定。"
 summary:
-  en: "OpenAI dates the six family 381 manuscripts to December 4; the accompanying Git commit 14ea6ca is dated December 5 UTC. The formal scope explicitly says the Lean argument differs from the papers, using torus fillings and a nonabelian monopole count. The public Comparator challenge is a target statement, not independent proof acceptance. No external replay or specialist semantic audit established."
-  zh-CN: "OpenAI 将第 381 成果族六篇手稿标为 12 月 4 日版；对应 Git 提交 14ea6ca 为 UTC 12 月 5 日。形式化说明明确称 Lean 论证与手稿不同，使用环面填充及非阿贝尔 monopole 计数。公开 Comparator Challenge 是目标命题，不代表独立证明接受。未确认外部重放或专家语义审计。"
+  en: "OpenAI dates the six family 381 manuscripts to December 4; the accompanying Git commit 14ea6ca is dated December 5 UTC. The formal scope explicitly says the Lean argument differs from the papers, using torus fillings and a nonabelian monopole count. The public Comparator challenge is a target statement, not independent proof acceptance. On December 7 Manolescu and other topologists posted Alpöge's Claude-generated Lean development with permission. Its construction differs from OpenAI's. Sutherland's December 8 02:12 UTC report records successful independent builds, standard-axiom audits, module replays and Comparator for both developments, with formal bridges between their targets. The public posting group explicitly does not claim to understand the generated write-ups. The checks do not establish the fidelity of all six OpenAI manuscripts or priority."
+  zh-CN: "OpenAI 将第 381 成果族六篇手稿标为 12 月 4 日版；对应 Git 提交 14ea6ca 为 UTC 12 月 5 日。形式化说明明确称 Lean 论证与手稿不同，使用环面填充及非阿贝尔 monopole 计数。公开 Comparator Challenge 是目标命题，不代表独立证明接受。12 月 7 日 Manolescu 等拓扑学家经许可公开 Alpöge 使用 Claude 生成的 Lean 工程，其构造不同于 OpenAI。Sutherland 于 UTC 12 月 8 日 02:12 报告两工程独立编译、标准公理审计、逐模块重放与 Comparator 均通过，并建立形式命题之间的桥接。公开工件的拓扑学家明确未声称已理解 AI 生成的证明稿。这些核验不建立 OpenAI 六篇手稿全部内容的忠实性或优先权。"
 why_it_matters:
   en: "This would distinguish smooth structures on a topological sphere in dimension four, with major consequences for four-manifold topology. The historical release is not an assertion that the conjecture is settled."
   zh-CN: "若成立，将区分四维拓扑球面上的光滑结构，对四维流形拓扑具有重大意义。历史发布记录并不宣称猜想已经解决。"
 ai_role:
   level: unclear
   description:
-    en: "OpenAI publishes the result as part of its AI mathematics collection; specific model workflow and individual degree of autonomy are not established."
-    zh-CN: "OpenAI 在 AI 数学成果库发布该结果；具体模型工作流及逐项自主程度尚未确认。"
+    en: "OpenAI publishes the result as part of its AI mathematics collection; specific model workflow and individual degree of autonomy are not established. The subsequently released Anthropic development and write-ups are attributed to Claude by its README."
+    zh-CN: "OpenAI 在 AI 数学成果库发布该结果；具体模型工作流及逐项自主程度尚未确认。后续公开的 Anthropic 工程及证明稿由其 README 归于 Claude。"
 human_contribution:
   description:
-    en: "OpenAI curates the release and formal scope; the individual human mathematical contributions and independent specialist review are not established."
-    zh-CN: "OpenAI 整理发布及形式范围；逐项人类数学贡献与独立专家审查尚未确认。"
-systems: ["openai-internal-math-model","lean"]
-organizations: ["openai"]
+    en: "OpenAI curates the release and formal scope; the individual human mathematical contributions to that development are not established. Alpöge produced the other Lean code using an internal Claude model; Manolescu and fellow topologists published it with permission, and Sutherland carried out independent checks with Claude Code."
+    zh-CN: "OpenAI 整理发布及形式范围；该工程逐项人类数学贡献尚未确认。Alpöge 使用内部 Claude 模型生成另一份 Lean 代码；Manolescu 等拓扑学家经许可公开，Sutherland 借助 Claude Code 开展独立核验。"
+systems: ["openai-internal-math-model","claude-research","lean"]
+organizations: ["openai","anthropic"]
 people: []
 problems: ["smooth-four-dimensional-poincare-conjecture"]
 methods: ["four-manifold-topology","formal-verification"]
 verification:
-  evidence_level: E3
-  status: under_verification
-  formal_assurance: artifact_available
+  evidence_level: E4
+  status: partially_verified
+  formal_assurance: independently_replayed
   history:
     - date: '2026-12-04'
       status: under_verification
@@ -55,6 +55,12 @@ verification:
       note:
         en: "Dated manuscripts and formal scope publicly available; distinct Lean argument. No independent replay or conventional proof review established."
         zh-CN: "带日期的手稿及形式范围公开；Lean 论证不同于手稿。未确认独立重放或常规证明审查。"
+    - date: '2026-12-08'
+      status: partially_verified
+      evidence_level: E4
+      note:
+        en: "MIT reports both pinned developments pass sandboxed builds, three-standard-axiom audits, module and export replays, and Comparator. A duplicate-theorem handling change to lean4lean was needed for 47 OpenAI modules and is documented. The two homotopy formulations are bridged in Lean; the homeomorphism formulation additionally uses the OpenAI Freedman development in one direction. No whole-manuscript, mathematical-correctness or priority verdict."
+        zh-CN: "MIT 报告两份固定版本工程通过隔离编译、三项标准公理审计、逐模块及导出重放与 Comparator。OpenAI 的 47 个模块需要 lean4lean 重复定理处理规则调整，已有记录。两个同伦表述在 Lean 中建立桥接；同胚表述的一个方向另使用 OpenAI 的 Freedman 工程。未对整套手稿、数学正确性或优先权作裁决。"
 sources:
   - id: openai-smooth-four-poincare-claim-source-1
     tier: S1
@@ -80,11 +86,35 @@ sources:
     primary: true
     published_date: '2026-12-04'
     accessed_at: '2026-12-06'
+  - id: anthropic-four-sphere-release
+    tier: S1
+    type: formal_artifact
+    title: Alpöge–Claude ExoticFourSphere release
+    url: https://github.com/manolesc/ExoticFourSphere/tree/5845c7a2c1838138f1b73a862cb7225736977f77
+    primary: true
+    published_date: '2026-12-07'
+    accessed_at: '2026-12-13'
+  - id: mit-two-four-sphere-replays
+    tier: S3
+    type: independent_analysis
+    title: MIT verification of both Lean counterexample developments
+    url: https://math.mit.edu/~drew/exotic4sphere/
+    primary: false
+    published_date: '2026-12-07'
+    accessed_at: '2026-12-13'
 artifacts:
   - id: openai-smooth-four-poincare-claim-artifact-1
     kind: proof
     title: "Smooth Poincaré Comparator challenge"
     url: https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/lean/ComparatorChallenges/SmoothPoincare.lean
+  - id: anthropic-four-sphere-development
+    kind: proof
+    title: Alpöge–Claude Lean development
+    url: https://github.com/manolesc/ExoticFourSphere/tree/5845c7a2c1838138f1b73a862cb7225736977f77
+  - id: mit-four-sphere-verification
+    kind: supplement
+    title: Independent logs and statement bridges
+    url: https://math.mit.edu/~drew/exotic4sphere/
 relationships:
   predecessors: []
   successors: []
@@ -95,6 +125,6 @@ timeline:
 tags: ["openai","lean","topology"]
 editorial:
   created_at: '2026-12-06'
-  last_reviewed: '2026-12-06'
+  last_reviewed: '2026-12-13'
   reviewers: []
 corrections: []
