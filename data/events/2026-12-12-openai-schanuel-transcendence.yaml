@@ -1,0 +1,110 @@
+schema_version: 1
+id: evt-2026-openai-schanuel-transcendence
+slug: openai-schanuel-transcendence
+title:
+  en: "OpenAI releases Schanuel and transcendence proof claims"
+  zh-CN: "OpenAI 发布 Schanuel 猜想及超越数论证明主张"
+dates:
+  event: '2026-12-12'
+  first_public_claim: '2026-12-12'
+  paper_release: '2026-12-12'
+  artifact_release: '2026-12-12'
+  independently_verified: null
+  added_to_chronicle: '2026-12-13'
+  last_updated: '2026-12-13'
+event_types: ["discovery","proof","formalization"]
+significance:
+  tier: H1
+  rationale:
+    en: "A research family claims advances on several foundational transcendence conjectures, linking earlier tensor complexity work to arithmetic geometry; selected formal targets have independent replay."
+    zh-CN: "该成果族主张解决多个基础超越数论猜想，将此前张量复杂度研究与算术几何联系起来；部分形式目标已有独立重放。"
+mathematical_novelty:
+  type: new_result
+interfaces: ["informal","formal"]
+claim:
+  en: "OpenAI claims the complex and p-adic Schanuel conjectures and other transcendence results, including algebraic independence of e and pi and of pi together with odd zeta values."
+  zh-CN: "OpenAI 主张复数及 p 进 Schanuel 猜想等超越数论结果，包括 e 与 π 的代数独立性，以及 π 与奇数 ζ 值的联合代数独立性。"
+summary:
+  en: "Eight manuscripts dated December 11 were publicly announced December 12 as family 382. The scope document excludes general tensor bounds, adelic Hodge comparison, period monodromy and the Mumford–Tate conjecture from Comparator targets. Sutherland's December 12 22:01 UTC report records nine selected challenge groups passing, including complex Schanuel; whole-closure Lean replay was still running. The other manuscript claims and informal-to-formal fidelity remain separate questions."
+  zh-CN: "12 月 11 日版八篇手稿于 12 月 12 日作为第 382 成果族发布。形式化范围明确排除一般张量界、Hodge 滤过的 adelic 比较、周期单值化及 Mumford–Tate 猜想等 Comparator 目标。Sutherland 于 UTC 12 月 12 日 22:01 报告九组所选 Challenge 通过，包括复数 Schanuel；全依赖闭包 Lean 重放仍在运行。其余手稿主张及形式语义忠实性需另行审查。"
+why_it_matters:
+  en: "Complex Schanuel would unify many classical transcendence questions; the released scope and selected independent checks make this a historically significant research claim, not a declaration of mathematical acceptance."
+  zh-CN: "复数 Schanuel 猜想若成立将统一许多经典超越数论问题；公开范围与部分独立核验使此次主张具有历史重要性，但并非数学界接受的判定。"
+ai_role:
+  level: unclear
+  description:
+    en: "OpenAI presents this family in its AI mathematics collection; the exact model and division of proof-generation work are not specified in the release history."
+    zh-CN: "OpenAI 在 AI 数学成果库发布该成果族；发布历史未明确逐项模型及证明生成分工。"
+human_contribution:
+  description:
+    en: "OpenAI curates the manuscripts and formal targets. Sutherland reports independent checks run with Claude Code; individual human mathematical proof contributions and specialist review are not established here."
+    zh-CN: "OpenAI 整理手稿与形式目标。Sutherland 报告借助 Claude Code 开展独立检查；逐项人类数学证明贡献与专家审阅范围尚未确认。"
+systems: ["openai-internal-math-model","lean"]
+organizations: ["openai"]
+people: []
+problems: ["schanuel-conjecture","transcendence-theory"]
+methods: ["formal-verification","number-theory"]
+verification:
+  evidence_level: E4
+  status: partially_verified
+  formal_assurance: independently_replayed
+  history:
+    - date: '2026-12-12'
+      status: under_verification
+      evidence_level: E3
+      note:
+        en: "Public release and formal scope establish the attributed claims."
+        zh-CN: "公开发布及形式化范围确立归属明确的研究主张。"
+    - date: '2026-12-13'
+      status: partially_verified
+      evidence_level: E4
+      note:
+        en: "Eight manuscripts dated December 11 were publicly announced December 12 as family 382. The scope document excludes general tensor bounds, adelic Hodge comparison, period monodromy and the Mumford–Tate conjecture from Comparator targets. Sutherland's December 12 22:01 UTC report records nine selected challenge groups passing, including complex Schanuel; whole-closure Lean replay was still running. The other manuscript claims and informal-to-formal fidelity remain separate questions. Chronicle does not decide mathematical correctness or priority."
+        zh-CN: "12 月 11 日版八篇手稿于 12 月 12 日作为第 382 成果族发布。形式化范围明确排除一般张量界、Hodge 滤过的 adelic 比较、周期单值化及 Mumford–Tate 猜想等 Comparator 目标。Sutherland 于 UTC 12 月 12 日 22:01 报告九组所选 Challenge 通过，包括复数 Schanuel；全依赖闭包 Lean 重放仍在运行。其余手稿主张及形式语义忠实性需另行审查。 Chronicle 不裁决数学正确性或优先权。"
+sources:
+  - id: openai-schanuel-transcendence-history
+    tier: S2
+    type: official_announcement
+    title: OpenAI release history
+    url: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026
+    primary: true
+    published_date: '2026-12-12'
+    accessed_at: '2026-12-13'
+  - id: openai-schanuel-transcendence-scope
+    tier: S1
+    type: formal_artifact
+    title: Family 382 Lean scope and linked manuscripts
+    url: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md
+    primary: true
+    published_date: '2026-12-12'
+    accessed_at: '2026-12-13'
+  - id: openai-schanuel-transcendence-mit
+    tier: S3
+    type: independent_analysis
+    title: Andrew Sutherland (MIT) verification records
+    url: https://math.mit.edu/~drew/schanuel/
+    primary: false
+    published_date: '2026-12-12'
+    accessed_at: '2026-12-13'
+artifacts:
+  - id: openai-schanuel-transcendence-formal-scope
+    kind: proof
+    title: Lean scope and Comparator targets
+    url: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md
+  - id: openai-schanuel-transcendence-verification
+    kind: supplement
+    title: Independent verification logs
+    url: https://math.mit.edu/~drew/schanuel/
+relationships:
+  predecessors: []
+  successors: []
+  related: ["evt-2026-openai-matrix-exponent-nine-fourths"]
+timeline:
+  featured: true
+  significance: primary
+tags: ["openai","lean","number-theory"]
+editorial:
+  created_at: '2026-12-13'
+  last_reviewed: '2026-12-13'
+  reviewers: []
+corrections: []
