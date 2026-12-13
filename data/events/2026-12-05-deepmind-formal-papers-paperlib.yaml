@@ -1,0 +1,84 @@
+schema_version: 1
+id: evt-2026-deepmind-formal-papers-paperlib
+slug: deepmind-formal-papers-paperlib
+title:
+  en: "DeepMind releases Formal Papers and PaperLib"
+  zh-CN: "DeepMind 发布 Formal Papers 与 PaperLib"
+dates:
+  event: '2026-12-05'
+  first_public_claim: '2026-12-05'
+  paper_release: null
+  artifact_release: '2026-12-05'
+  independently_verified: null
+  added_to_chronicle: '2026-12-13'
+  last_updated: '2026-12-13'
+event_types: ["infrastructure","formalization","system"]
+significance:
+  tier: H1
+  rationale:
+    en: "The release of approximately 25,000 AI-generated paper formalizations and a shared library across 43 repositories is a landmark change in the scale and reuse architecture of research-literature autoformalization. H1 records the released infrastructure, not the correctness of every paper translation."
+    zh-CN: "约 2.5 万篇 AI 生成的论文形式化与分布于 43 个仓库的共享基础库，标志研究文献自动形式化的规模与复用架构发生重大变化。H1 记录公开基础设施的历史意义，不认证每篇论文翻译的正确性。"
+mathematical_novelty:
+  type: tooling_only
+interfaces: ["formal"]
+claim:
+  en: "The Google DeepMind-hosted project reports an open Lean 4 collection of approximately 25,000 mathematical and computer-science paper formalizations, supported by the reusable PaperLib library."
+  zh-CN: "Google DeepMind 名下的项目报告公开约 2.5 万篇数学及计算机科学论文的 Lean 4 形式化工件，并提供可复用的 PaperLib 共享库。"
+summary:
+  en: "The repository changelog dates the initial release to December 5, population of all period repositories to December 6, and clarifications of translation notes and arXiv metadata to December 7. This is a historical backfill triggered by the in-window clarification. Proofs are reported kernel-checked without sorry, but tagged megatheorems explicitly rely on private axioms for missing literature results. Per-paper metadata records such dependencies. The project expects translation mistakes and warns that formal notes do not establish errors in the original papers. No independent corpus-wide build or semantic audit was established here."
+  zh-CN: "仓库变更日志将初始发布标为 12 月 5 日、全部分期仓库填充标为 12 月 6 日，形式化说明和 arXiv 版本元数据的澄清标为 12 月 7 日。本条为窗口内澄清触发的历史补录。项目报告证明通过内核检查且无 sorry，但标记为 megatheorem 的缺失文献结果明确依赖私有公理，各论文元数据记录相关依赖。项目预期存在翻译错误，并警告形式化说明不能证明原论文错误。本次未确认第三方全库重建或语义审计。"
+why_it_matters:
+  en: "Shared background theory, paper-specific packages and explicit axiom metadata address infrastructure bottlenecks in large-scale autoformalization. The separation of formal derivation from semantic fidelity matters when building on generated libraries."
+  zh-CN: "共享背景理论、独立论文 package 与显式公理元数据针对大规模自动形式化的基础设施瓶颈。使用生成库时，必须区分形式推导与语义忠实性。"
+ai_role:
+  level: unclear
+  description:
+    en: "The README explicitly attributes formalizations, documentation and per-paper notes to autonomous AI systems. It does not identify the complete model-level provenance or human intervention history."
+    zh-CN: "README 明确将形式化、文档及逐论文说明归于自主 AI 系统；未披露完整模型级来源与人工干预历史。"
+human_contribution:
+  description:
+    en: "The original mathematical research belongs to the respective source authors. The releasing team organizes the corpus, infrastructure, license filters and feedback channels; exact human review coverage is not established."
+    zh-CN: "原始数学研究归各来源论文作者。发布团队组织语料、基础设施、许可筛选及反馈渠道；具体人工审查覆盖尚未确认。"
+systems: ["formal-papers","paperlib","lean","mathlib"]
+organizations: ["google-deepmind"]
+people: []
+problems: []
+methods: ["autoformalization","formal-verification","library-reuse"]
+verification:
+  evidence_level: E3
+  status: under_verification
+  formal_assurance: machine_checked
+  history:
+    - date: '2026-12-05'
+      status: under_verification
+      evidence_level: E3
+      note:
+        en: "Public repository reports kernel checking with explicit megatheorem axioms. December 7 documentation clarifies translation notes; no corpus-wide independent replay or fidelity audit claimed."
+        zh-CN: "公开仓库报告内核检查及显式 megatheorem 公理。12 月 7 日文档澄清翻译说明；不声称全库独立重放或忠实性审计。"
+sources:
+  - id: formal-papers-release-readme
+    tier: S1
+    type: repository
+    title: Formal Papers and PaperLib README and changelog
+    url: https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/README.md
+    primary: true
+    published_date: '2026-12-05'
+    accessed_at: '2026-12-13'
+artifacts:
+  - id: formal-papers-paperlib-repo
+    kind: code
+    title: Shared PaperLib and period-repository index
+    url: https://github.com/google-deepmind/formal-papers/tree/6fbdced1be1cb1154052f19f5ca64052e32dc819
+relationships:
+  predecessors: ["evt-2017-mathlib3"]
+  successors: []
+  related: ["evt-2026-lean-pool"]
+timeline:
+  featured: true
+  significance: primary
+tags: ["lean","autoformalization","infrastructure"]
+editorial:
+  created_at: '2026-12-13'
+  last_reviewed: '2026-12-13'
+  reviewers: []
+corrections: []
