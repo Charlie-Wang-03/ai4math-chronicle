@@ -15,7 +15,7 @@ dates:
   artifact_release: '2026-11-20'
   independently_verified: null
   added_to_chronicle: '2026-11-21'
-  last_updated: '2026-11-22'
+  last_updated: '2026-12-06'
 
 event_types:
   - discovery
@@ -54,13 +54,12 @@ claim:
     A first-person note on mathematician Levent Alpöge's website dated 20 November 2026 says
     that he and Claude found a proof of the Riemann hypothesis and that the method also resolves
     the generalized Riemann hypothesis. The note asserts that the arguments have been formalized
-    in Lean without additional assumptions. These are the author's claims, not conclusions that
-    Chronicle or independent mathematicians have validated.
+    in Lean without additional assumptions. These are the author's claims, now supported by independent formal checks;
+    Chronicle does not adjudicate mathematical correctness.
   zh-CN: >-
     2026 年 11 月 20 日，数学家 Levent Alpöge 个人网站上的第一人称声明称，他与 Claude
     找到了黎曼猜想的证明，而且方法还解决了广义黎曼猜想；声明并称相关论证已在 Lean
-    中完成无需额外假设的形式化。这些均为发布方主张，并非 Chronicle 或独立数学家
-    已经核准的结论。
+    中完成无需额外假设的形式化。这些是发布方主张，现有独立形式化检查提供佐证；Chronicle 不自行裁决数学正确性。
 
 summary:
   en: >-
@@ -71,11 +70,15 @@ summary:
     have passed kernel replay in Sutherland's audit. Independent nanoda and con-leche
     kernels accepted the full export; con-leche and con-ron comparison modes matched all
     five statements against a clean Mathlib-only challenge. Sutherland also reports
-    a sandboxed rebuild reproducing the exported proof byte for byte. As of his
-    22 November 04:35 UTC update, the full Lean 4.36 Comparator run and the Lean-kernel
-    replay of the exported file were still running. These checks are substantial formal
-    corroboration, not a mathematical exposition, community acceptance, or an independent
-    adjudication of the informal RH/GRH proof claim.
+    a sandboxed rebuild reproducing the exported proof byte for byte. By 25 November UTC,
+    both export-level Lean kernels and both reported Comparator runs had succeeded.
+    MIT's 27 November log distinguishes incompatible bundled checkers from successful
+    compatible versions. On 25 November Luke Sernau, Anthropic colleagues and Claude
+    released derivative readable and compact editions (about 300,000 and 76,000 code
+    lines excluding blanks and comments). MIT reports full paranoid Comparator acceptance
+    for both; Waterloo's Michael Rubinstein reports all six kernels accepted the compact
+    edition on 26 November. These are independent formal corroboration, not a full human
+    mathematical exposition or a Chronicle adjudication of correctness or prize status.
   zh-CN: >-
     Alpöge 公开四页说明与包含 175187 个 Lean 源码模块的 14 分卷归档。
     Andrew Sutherland（MIT）及独立的 LUMI 核验团队于 11 月 21—22 日报告：
@@ -84,10 +87,13 @@ summary:
     独立的 nanoda 与 con-leche 内核接受了完整导出，con-leche 和 con-ron
     的命题比较模式确认五条定理与干净的 Mathlib-only Challenge 一致；
     Sutherland 还报告隔离重建生成了字节一致的证明导出文件。
-    截至其 11 月 22 日 04:35 UTC 更新，完整的 Lean 4.36 Comparator 检查
-    与导出文件的 Lean 内核重放仍在运行。这些是重要的形式化核验佐证，
-    但不等于常规数学证明说明、数学界正式接受，或 Chronicle 对 RH/GRH
-    自然语言证明正确性的独立裁决。
+    截至 11 月 25 日 UTC，导出级两个 Lean 内核及两次 Comparator 检查
+    均已成功。MIT 11 月 27 日的日志区分了不兼容的随附检查器与成功的兼容版本。
+    11 月 25 日，Luke Sernau 与 Anthropic 同事及 Claude 发布同一证明的可读版
+    与紧凑版，分别约含 30 万与 7.6 万行非空非注释代码。MIT 报告两个版本均通过
+    paranoid Comparator；Waterloo 的 Michael Rubinstein 报告紧凑版于 26 日
+    通过全部六个内核。这些是独立形式化佐证，不等于完整的人类可读数学证明说明，
+    也不意味着 Chronicle 自行裁决数学正确性或奖项状态。
 
 why_it_matters:
   en: >-
@@ -190,7 +196,68 @@ verification:
           与导出级 Lean 内核检查仍在运行。当前状态仅认可形式化工件
           获得实质独立核验，不对底层数论论证、优先权和归属作最终裁决。
 
+    - date: '2026-11-29'
+      status: partially_verified
+      evidence_level: E4
+      note:
+        en: >-
+          MIT's 27 November log records successful export kernel and Comparator
+          checks on 22–25 November. The shorter derivative editions released on
+          25 November passed independent checks; Waterloo reports all six kernels
+          accepted the compact edition on 26 November, without the Comparator sandbox.
+          A stronger event-level label requires trusted-maintainer approval.
+        zh-CN: >-
+          MIT 11 月 27 日日志记录了 22—25 日成功的导出级内核和 Comparator
+          检查。25 日发布的缩短版亦获独立核验；Waterloo 报告紧凑版于 26 日
+          通过六个内核，但该次运行未使用 Comparator 沙箱。更高的事件级核验
+          状态须由可信维护者批准。
+
+    - date: '2026-12-02'
+      status: partially_verified
+      evidence_level: E4
+      note:
+        en: >-
+          Olga Holtz's preprint derives RH from a remaining weighted inert-prime
+          estimate and reformulates the arithmetic problem in the iterated-theta-lift
+          construction. It expressly does not derive the bound for the signed
+          finite-place contribution. This is partial human-oriented exposition,
+          not a complete independent mathematical proof.
+        zh-CN: >-
+          Olga Holtz 的预印本从尚待建立的加权惰性素数估计推导 RH，
+          并重新表述迭代 theta lift 构造中的算术问题。文中明确未推导
+          有符号有限位贡献的界。这是面向人类理解的部分说明，并非完整独立数学证明。
+
+    - date: '2026-12-04'
+      status: partially_verified
+      evidence_level: E4
+      note:
+        en: >-
+          Clay Mathematics Institute described the November announcement as historically
+          significant and distinguished formal verification from the required rigorous
+          human understanding. Its problem page still lists RH as Active. This is an
+          institutional assessment of the process, not prize acceptance or a new replay.
+        zh-CN: >-
+          Clay 数学研究所指出 11 月公告具有重大历史意义，同时区分形式化核验与
+          所需的严格人类数学理解。其问题页面仍标记 RH 为 Active。这是机构对
+          评估进程的说明，不代表奖项认定或新的内核重放。
+
 sources:
+  - id: holtz-rh-human-exposition-dec02
+    tier: S3
+    type: independent_analysis
+    title: Olga Holtz — The Riemann Hypothesis for humans
+    url: https://arxiv.org/abs/2612.03144
+    primary: false
+    published_date: '2026-12-02'
+    accessed_at: '2026-12-06'
+  - id: clay-millennium-update-dec04
+    tier: S2
+    type: official_announcement
+    title: Millennium Prize Problems Update — Clay Mathematics Institute
+    url: https://www.claymath.org/news/millennium-prize-problems-update/
+    primary: false
+    published_date: '2026-12-04'
+    accessed_at: '2026-12-06'
   - id: alpoge-rh-remark
     tier: S2
     type: official_announcement
@@ -239,7 +306,7 @@ sources:
     url: https://math.mit.edu/~drew/grh/
     primary: false
     published_date: null
-    accessed_at: '2026-11-22'
+    accessed_at: '2026-11-29'
   - id: lumi-rh-independent-build
     tier: S3
     type: independent_analysis
@@ -248,6 +315,31 @@ sources:
     primary: false
     published_date: null
     accessed_at: '2026-11-22'
+
+  - id: sernau-shorter-grh-lean
+    tier: S1
+    type: formal_artifact
+    title: Luke Sernau, Anthropic colleagues and Claude — shorter RH/Dirichlet GRH Lean editions
+    url: https://github.com/lsernau/grh-lean
+    primary: true
+    published_date: '2026-11-25'
+    accessed_at: '2026-11-29'
+  - id: mit-sutherland-short-grh
+    tier: S3
+    type: independent_analysis
+    title: Andrew Sutherland — verification files for the shorter Lean proof
+    url: https://math.mit.edu/~drew/shortgrh/
+    primary: false
+    published_date: null
+    accessed_at: '2026-11-29'
+  - id: waterloo-rubinstein-grh
+    tier: S3
+    type: independent_analysis
+    title: Michael Rubinstein — Alpöge/Claude GRH and compact-edition verification
+    url: https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/
+    primary: false
+    published_date: null
+    accessed_at: '2026-11-29'
 
 artifacts:
   - id: alpoge-rh-lean-archive
@@ -266,6 +358,15 @@ artifacts:
     kind: supplement
     title: Independent LUMI build and proof-dependency audit
     url: https://github.com/aapolipponen/rh-lean-check-lumi
+
+  - id: sernau-grh-shorter-editions
+    kind: proof
+    title: Readable and compact Lean editions of the same five theorems
+    url: https://github.com/lsernau/grh-lean
+  - id: mit-short-grh-replay-logs
+    kind: supplement
+    title: MIT shorter-edition replay and Comparator logs
+    url: https://math.mit.edu/~drew/shortgrh/
 
 relationships:
   predecessors: []
@@ -289,7 +390,7 @@ tags:
 
 editorial:
   created_at: '2026-11-21'
-  last_reviewed: '2026-11-22'
+  last_reviewed: '2026-12-06'
   reviewers: []
 
 corrections: []
