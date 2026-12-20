@@ -1,0 +1,27 @@
+schema_version: 1
+id: "evt-2026-openai-bsd-rank-claim"
+slug: "openai-bsd-rank-claim"
+title: {"en":"OpenAI releases BSD rank conjecture proof claim","zh-CN":"OpenAI 发布 BSD 秩猜想证明主张"}
+dates: {"event":"2026-12-20","first_public_claim":"2026-12-20","paper_release":"2026-12-20","artifact_release":"2026-12-20","independently_verified":null,"added_to_chronicle":"2026-12-20","last_updated":"2026-12-20"}
+event_types: ["discovery","proof","formalization"]
+significance: {"tier":"H1","rationale":{"en":"The rank part of Birch and Swinnerton-Dyer is a Millennium Prize Problem; the public release and independently checked formal targets are a major AI mathematics milestone, regardless of ultimate acceptance.","zh-CN":"Birch–Swinnerton-Dyer 秩猜想涉及千禧年难题；公开发布及独立核验的形式目标构成重大 AI 数学历史节点，与最终接受相区分。"}}
+mathematical_novelty: {"type":"new_result"}
+interfaces: ["informal","formal"]
+claim: {"en":"OpenAI reports that for every elliptic curve over Q, the analytic order of vanishing at one equals the Mordell–Weil rank, with meromorphic continuation, and reports finiteness of Tate–Shafarevich groups and related results.","zh-CN":"OpenAI 报告任意有理数域椭圆曲线的 L 函数具有亚纯延拓，且在 1 处的零点阶数等于 Mordell–Weil 秩；另报告 Tate–Shafarevich 群有限性及关联结果。"}
+summary: {"en":"Family 386 contains four manuscripts dated December 19; public repository PR 10 merged December 20 at 01:19 UTC (December 19 in US time zones). The general leading coefficient over Q remains undetermined. MIT's December 20 05:50 UTC report records 40/40 successful checks across five challenges, with 19,775 imported project modules and only standard axioms. Higher symmetric powers and the general positive-characteristic Tate statement are outside the published Lean scope; the scope lists the full formula over global function fields separately.","zh-CN":"第 386 成果族含四篇 12 月 19 日版手稿；公开仓库 PR 10 于 UTC 12 月 20 日 01:19 合并（美国时区仍为 12 月 19 日）。有理数域的一般首项系数仍未确定。MIT 于 UTC 12 月 20 日 05:50 报告五组挑战共 40/40 项检查通过，涉及 19775 个项目模块且仅用标准公理。高阶对称幂与一般正特征 Tate 命题超出已公布 Lean 范围；整体函数域的完整公式另列。"}
+why_it_matters: {"en":"The rank conjecture connects rational points to analytic L-functions. Inspectable certificates enable independent testing of this central mathematical claim without conflating it with the refined formula or prize recognition.","zh-CN":"秩猜想联系有理点与解析 L 函数。可检查证书允许独立核验这一核心数学主张，而不与精细公式或正式授奖混同。"}
+ai_role: {"level":"unclear","description":{"en":"OpenAI attributes this collection to an unnamed internal model; individual model and human intervention details are not disclosed.","zh-CN":"OpenAI 将成果库归于未命名内部模型；逐项模型与人工干预细节未披露。"}}
+human_contribution: {"description":{"en":"OpenAI selected and released the manuscripts; Sutherland reports independent checks with Claude Code. Specialist semantic and mathematical review is distinct from those checks.","zh-CN":"OpenAI 选编并发布手稿；Sutherland 报告借助 Claude Code 进行独立检查。专家语义与数学审查不同于这些检查。"}}
+systems: ["openai-internal-math-model","lean"]
+organizations: ["openai"]
+people: []
+problems: ["birch-swinnerton-dyer-conjecture","tate-shafarevich-group","tate-conjecture"]
+methods: ["number-theory","formal-verification"]
+verification: {"evidence_level":"E4","status":"partially_verified","formal_assurance":"independently_replayed","history":[{"date":"2026-12-20","status":"partially_verified","evidence_level":"E4","note":{"en":"40 checks passed across five independently prepared challenges. This does not establish full manuscript coverage, final correctness or prize acceptance.","zh-CN":"独立准备的五组挑战共 40 项检查通过；不确认全部手稿覆盖、最终数学正确性或奖项认定。"}}]}
+sources: [{"id":"bsd-release","tier":"S2","type":"official_announcement","title":"Family 386 public merge","url":"https://github.com/openai/math/pull/10","primary":true,"published_date":"2026-12-20","accessed_at":"2026-12-20"},{"id":"bsd-scope","tier":"S1","type":"formal_artifact","title":"Family 386 Lean scope","url":"https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/386.md","primary":true,"published_date":"2026-12-20","accessed_at":"2026-12-20"},{"id":"bsd-mit","tier":"S3","type":"independent_analysis","title":"Sutherland independent checks","url":"https://math.mit.edu/~drew/openai-bsd/","primary":false,"published_date":"2026-12-20","accessed_at":"2026-12-20"}]
+artifacts: [{"id":"bsd-lean","kind":"proof","title":"Lean scope and challenges","url":"https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/386.md"}]
+relationships: {"predecessors":[],"successors":[],"related":["evt-2026-openai-math-release"]}
+timeline: {"featured":true,"significance":"primary"}
+tags: ["lean","openai"]
+editorial: {"created_at":"2026-12-20","last_reviewed":"2026-12-20","reviewers":[]}
+corrections: []
