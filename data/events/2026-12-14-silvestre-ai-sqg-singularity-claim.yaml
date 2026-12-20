@@ -20,7 +20,7 @@ methods: ["partial-differential-equations","formal-verification"]
 verification: {"evidence_level":"E3","status":"under_verification","formal_assurance":"artifact_available","history":[{"date":"2026-12-14","status":"under_verification","evidence_level":"E3","note":{"en":"Paper and proof-bearing repository available. Standard axiom claim is from the author; no independent replay established.","zh-CN":"论文及证明仓库公开。标准公理主张来自作者；尚未确认独立重放。"}}]}
 sources: [{"id":"sqg-paper","tier":"S1","type":"paper","title":"Formation of singularities for SQG","url":"https://hexagonmath.org/2612.02082v1","primary":true,"published_date":"2026-12-14","accessed_at":"2026-12-20"},{"id":"sqg-lean","tier":"S1","type":"formal_artifact","title":"SQG Lean development","url":"https://github.com/luissilvestre/sqg-lean/tree/755e0e178984c1e3c1dbb6cde032683c4e329c8e","primary":true,"published_date":null,"accessed_at":"2026-12-20"}]
 artifacts: [{"id":"sqg-proof","kind":"proof","title":"SQG Lean targets","url":"https://github.com/luissilvestre/sqg-lean/tree/755e0e178984c1e3c1dbb6cde032683c4e329c8e"}]
-relationships: {"predecessors":[],"successors":[],"related":["evt-2026-openai-navier-stokes-solution-claim"]}
+relationships: {"predecessors":[],"successors":[],"related":["evt-2026-openai-navier-stokes"]}
 timeline: {"featured":true,"significance":"primary"}
 tags: ["lean","silvestre"]
 editorial: {"created_at":"2026-12-20","last_reviewed":"2026-12-20","reviewers":[]}
