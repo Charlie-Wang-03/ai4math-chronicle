@@ -1,0 +1,27 @@
+schema_version: 1
+id: "evt-2026-ono-newman-partition-parity"
+slug: "ono-newman-partition-parity"
+title: {"en":"Ken Ono releases Newman partition parity proof with AI formalization","zh-CN":"Ken Ono 发布 Newman 分拆数奇偶问题证明与 AI 形式化"}
+dates: {"event":"2026-12-15","first_public_claim":"2026-12-15","paper_release":"2026-12-15","artifact_release":null,"independently_verified":null,"added_to_chronicle":"2026-12-20","last_updated":"2026-12-20"}
+event_types: ["formalization","proof"]
+significance: {"tier":"H2","rationale":{"en":"End-to-end AI formalization of a human research proof addressing a constructive partition-parity question dating to 1960, with executable certified constructions, is a field milestone in research-level autoformalization.","zh-CN":"针对源于 1960 年的分拆数奇偶性构造问题，人类研究证明的 AI 端到端形式化及认证可执行构造，构成研究级自动形式化的领域里程碑。"}}
+mathematical_novelty: {"type":"formalization_of_known_result"}
+interfaces: ["informal","formal"]
+claim: {"en":"The paper constructs infinite increasing index sequences prescribing odd and even partition values without computing partition numbers. It reports AxiomProver end-to-end Lean formalization, including the requisite class polynomial theory and certified algorithms.","zh-CN":"论文构造两列严格递增的指标，使分拆数分别为奇数和偶数，且不必计算分拆数。论文报告 AxiomProver 端到端 Lean 形式化，包括所需类多项式理论及认证算法。"}
+summary: {"en":"The December 15 arXiv preprint explicitly distinguishes the author's human mathematical ideas and original proof (no AI) from AI editorial assistance and subsequent AxiomProver formalization. A public Lean repository at commit bf2d976 documents theorem and executable algorithm files; its commit predates the paper, and first public artifact release date is not established. The positive-density/equidistribution conjectures remain separate. No independent replay or semantic audit is established.","zh-CN":"12 月 15 日 arXiv 预印本明确区分作者未使用 AI 的数学思想及原始证明、AI 编辑辅助与后续 AxiomProver 形式化。公开 Lean 仓库提交 bf2d976 列出定理及可执行算法文件，其提交早于论文，首次公开工件日期尚未确认。正密度及等分布猜想是其他问题。未确认独立重放或语义审计。"}
+why_it_matters: {"en":"This illustrates reuse of advanced number-theoretic infrastructure and certified computation for formalizing a new human research proof, rather than AI-originated mathematical discovery.","zh-CN":"这展示高级数论基础设施及认证计算在新人类研究证明形式化中的复用，而非 AI 原创数学发现。"}
+ai_role: {"level":"unclear","description":{"en":"AxiomProver carried out formalization; AI tools supplied editorial assistance, as disclosed in the paper.","zh-CN":"据论文披露，AxiomProver 完成形式化，AI 工具提供编辑辅助。"}}
+human_contribution: {"description":{"en":"Ken Ono states that the mathematical ideas and original proofs were developed without AI; earlier mathematical work is cited.","zh-CN":"Ken Ono 声明数学思想及原始证明未借助 AI；论文引用此前数学工作。"}}
+systems: ["axiomprover","lean"]
+organizations: ["axiom-math"]
+people: ["ken-ono"]
+problems: ["newman-partition-parity"]
+methods: ["formal-verification","number-theory"]
+verification: {"evidence_level":"E3","status":"under_verification","formal_assurance":"artifact_available","history":[{"date":"2026-12-15","status":"under_verification","evidence_level":"E3","note":{"en":"Paper and Lean artifacts available. End-to-end claim is from the author, no independent replay established.","zh-CN":"论文及 Lean 工件公开。端到端主张来自作者，尚未确认独立重放。"}}]}
+sources: [{"id":"ono-newman-paper","tier":"S1","type":"paper","title":"Prescribing the parity of partition numbers","url":"https://arxiv.org/abs/2612.23506","primary":true,"published_date":"2026-12-15","accessed_at":"2026-12-20"},{"id":"ono-newman-lean","tier":"S1","type":"formal_artifact","title":"AxiomProver NewmanParity","url":"https://github.com/AxiomMath/NewmanParity/tree/bf2d97629a00fdf68175442a1908b1cbf6ce7f45","primary":true,"published_date":null,"accessed_at":"2026-12-20"}]
+artifacts: [{"id":"newman-parity-lean","kind":"proof","title":"Lean development and executable parity sequences","url":"https://github.com/AxiomMath/NewmanParity/tree/bf2d97629a00fdf68175442a1908b1cbf6ce7f45"}]
+relationships: {"predecessors":[],"successors":[],"related":[]}
+timeline: {"featured":false,"significance":"primary"}
+tags: ["lean","partition","number-theory"]
+editorial: {"created_at":"2026-12-20","last_reviewed":"2026-12-20","reviewers":[]}
+corrections: []
