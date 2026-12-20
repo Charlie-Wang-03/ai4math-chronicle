@@ -1,0 +1,27 @@
+schema_version: 1
+id: "evt-2026-openai-beal-fermat-claim"
+slug: "openai-beal-fermat-claim"
+title: {"en":"OpenAI releases Beal conjecture proof claim","zh-CN":"OpenAI 发布 Beal 猜想证明主张"}
+dates: {"event":"2026-12-15","first_public_claim":"2026-12-15","paper_release":"2026-12-15","artifact_release":"2026-12-15","independently_verified":null,"added_to_chronicle":"2026-12-20","last_updated":"2026-12-20"}
+event_types: ["discovery","proof","formalization"]
+significance: {"tier":"H1","rationale":{"en":"Beal's conjecture has been a prominent open Diophantine problem since the 1990s; its claimed proof also yields a new proof of Fermat's Last Theorem. Independent checking of the published Lean targets provides substantive corroboration of this historical release.","zh-CN":"Beal 猜想是 20 世纪 90 年代以来的重要丢番图问题；所报告的证明亦导出费马大定理的新证明。已公布 Lean 目标的独立核验为这一历史发布提供实质佐证。"}}
+mathematical_novelty: {"type":"new_result"}
+interfaces: ["informal","formal"]
+claim: {"en":"OpenAI reports that positive integers x,y,z satisfying x^i+y^j=z^k with i,j,k at least 3 share a prime divisor. The release also claims results on powerful progressions, including Erdős–Mollin–Walsh.","zh-CN":"OpenAI 报告若正整数 x,y,z 满足 x^i+y^j=z^k，且三个指数均至少为 3，则三者具有共同素因子。发布还包含强力数数列相关主张，包括 Erdős–Mollin–Walsh 猜想。"}
+summary: {"en":"Family 385 comprises four manuscripts dated December 14; GitHub PR 9 was publicly merged December 15 at 07:46 UTC. The formal scope covers Beal and Fermat only, and the Lean proof differs from the first paper. Sutherland's December 15 report records all checks passing, all 925 modules accepted by Lean and lean4lean, and only the three standard axioms. The other three manuscripts' principal results were not covered.","zh-CN":"第 385 成果族含四篇 12 月 14 日版手稿；GitHub PR 9 于 UTC 12 月 15 日 07:46 公开合并。形式化范围仅涵盖 Beal 猜想和费马大定理，且 Lean 证明不同于首篇手稿的证明。Sutherland 12 月 15 日报告全部检查通过，925 个模块均被 Lean 与 lean4lean 接受，仅依赖三个标准公理。其余三篇主要结果不在此核验范围。"}
+why_it_matters: {"en":"The release connects a long-standing exponential Diophantine conjecture to a new route to Fermat's theorem and makes the key formal statements inspectable.","zh-CN":"发布将长期开放的指数型丢番图猜想与费马大定理的新证明路线相联系，并使核心形式命题可供检查。"}
+ai_role: {"level":"unclear","description":{"en":"The collection attributes manuscripts and supporting artifacts to an unnamed internal OpenAI model; individual autonomy is not quantified.","zh-CN":"成果库将手稿及证明工件归于未命名的 OpenAI 内部模型；未量化逐项自主程度。"}}
+human_contribution: {"description":{"en":"OpenAI curated the release. Andrew Sutherland conducted independent checks with Claude Code; the human specialist proof-review scope is not established.","zh-CN":"OpenAI 整理发布成果。Andrew Sutherland 借助 Claude Code 进行独立核验；人类专家证明审阅范围尚未确认。"}}
+systems: ["openai-internal-math-model","lean"]
+organizations: ["openai"]
+people: []
+problems: ["beal-conjecture","fermats-last-theorem","erdos-mollin-walsh-conjecture"]
+methods: ["number-theory","formal-verification"]
+verification: {"evidence_level":"E4","status":"partially_verified","formal_assurance":"independently_replayed","history":[{"date":"2026-12-15","status":"partially_verified","evidence_level":"E4","note":{"en":"Independent verification report confirms the two formal targets, not all four papers. No final correctness or priority decision.","zh-CN":"独立核验报告佐证两个形式目标，不覆盖全部四篇手稿。不裁决最终正确性或优先权。"}}]}
+sources: [{"id":"beal-release","tier":"S2","type":"official_announcement","title":"Family 385 public merge","url":"https://github.com/openai/math/pull/9","primary":true,"published_date":"2026-12-15","accessed_at":"2026-12-20"},{"id":"beal-scope","tier":"S1","type":"formal_artifact","title":"Family 385 Lean scope","url":"https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md","primary":true,"published_date":"2026-12-15","accessed_at":"2026-12-20"},{"id":"beal-mit","tier":"S3","type":"independent_analysis","title":"Sutherland independent checks","url":"https://math.mit.edu/~drew/beal/","primary":false,"published_date":"2026-12-15","accessed_at":"2026-12-20"}]
+artifacts: [{"id":"beal-lean","kind":"proof","title":"Lean scope and challenges","url":"https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md"}]
+relationships: {"predecessors":[],"successors":[],"related":["evt-2026-openai-math-release"]}
+timeline: {"featured":true,"significance":"primary"}
+tags: ["lean","openai"]
+editorial: {"created_at":"2026-12-20","last_reviewed":"2026-12-20","reviewers":[]}
+corrections: []
