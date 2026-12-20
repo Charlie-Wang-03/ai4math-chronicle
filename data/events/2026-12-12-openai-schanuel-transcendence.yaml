@@ -11,7 +11,7 @@ dates:
   artifact_release: '2026-12-12'
   independently_verified: null
   added_to_chronicle: '2026-12-13'
-  last_updated: '2026-12-13'
+  last_updated: '2026-12-20'
 event_types: ["discovery","proof","formalization"]
 significance:
   tier: H1
@@ -25,8 +25,8 @@ claim:
   en: "OpenAI claims the complex and p-adic Schanuel conjectures and other transcendence results, including algebraic independence of e and pi and of pi together with odd zeta values."
   zh-CN: "OpenAI 主张复数及 p 进 Schanuel 猜想等超越数论结果，包括 e 与 π 的代数独立性，以及 π 与奇数 ζ 值的联合代数独立性。"
 summary:
-  en: "Eight manuscripts dated December 11 were publicly announced December 12 as family 382. The scope document excludes general tensor bounds, adelic Hodge comparison, period monodromy and the Mumford–Tate conjecture from Comparator targets. Sutherland's December 12 22:01 UTC report records nine selected challenge groups passing, including complex Schanuel; whole-closure Lean replay was still running. The other manuscript claims and informal-to-formal fidelity remain separate questions."
-  zh-CN: "12 月 11 日版八篇手稿于 12 月 12 日作为第 382 成果族发布。形式化范围明确排除一般张量界、Hodge 滤过的 adelic 比较、周期单值化及 Mumford–Tate 猜想等 Comparator 目标。Sutherland 于 UTC 12 月 12 日 22:01 报告九组所选 Challenge 通过，包括复数 Schanuel；全依赖闭包 Lean 重放仍在运行。其余手稿主张及形式语义忠实性需另行审查。"
+  en: "Eight manuscripts dated December 11 were publicly announced December 12 as family 382. The scope document excludes general tensor bounds, adelic Hodge comparison, period monodromy and the Mumford–Tate conjecture from Comparator targets. Sutherland's December 12 22:01 UTC report records nine selected challenge groups passing, including complex Schanuel; whole-closure Lean replay was still running. The other manuscript claims and informal-to-formal fidelity remain separate questions. Sutherland's December 19 20:13 UTC update reports every check passed for all nine challenges; 14 theorems have only standard axioms. A supplementary single-process Lean whole-closure replay ran out of memory without rejecting a declaration; lean4lean whole-closure replay passed. This does not cover all manuscripts."
+  zh-CN: "12 月 11 日版八篇手稿于 12 月 12 日作为第 382 成果族发布。形式化范围明确排除一般张量界、Hodge 滤过的 adelic 比较、周期单值化及 Mumford–Tate 猜想等 Comparator 目标。Sutherland 于 UTC 12 月 12 日 22:01 报告九组所选 Challenge 通过，包括复数 Schanuel；全依赖闭包 Lean 重放仍在运行。其余手稿主张及形式语义忠实性需另行审查。 Sutherland 于 UTC 12 月 19 日 20:13 更新称九组挑战全部检查通过，14 条定理仅依赖标准公理。补充的单进程 Lean 全闭包重放因内存不足未完成，未拒绝任何声明；lean4lean 全闭包重放通过。此结果不覆盖全部手稿。"
 why_it_matters:
   en: "Complex Schanuel would unify many classical transcendence questions; the released scope and selected independent checks make this a historically significant research claim, not a declaration of mathematical acceptance."
   zh-CN: "复数 Schanuel 猜想若成立将统一许多经典超越数论问题；公开范围与部分独立核验使此次主张具有历史重要性，但并非数学界接受的判定。"
@@ -61,6 +61,12 @@ verification:
       note:
         en: "Eight manuscripts dated December 11 were publicly announced December 12 as family 382. The scope document excludes general tensor bounds, adelic Hodge comparison, period monodromy and the Mumford–Tate conjecture from Comparator targets. Sutherland's December 12 22:01 UTC report records nine selected challenge groups passing, including complex Schanuel; whole-closure Lean replay was still running. The other manuscript claims and informal-to-formal fidelity remain separate questions. Chronicle does not decide mathematical correctness or priority."
         zh-CN: "12 月 11 日版八篇手稿于 12 月 12 日作为第 382 成果族发布。形式化范围明确排除一般张量界、Hodge 滤过的 adelic 比较、周期单值化及 Mumford–Tate 猜想等 Comparator 目标。Sutherland 于 UTC 12 月 12 日 22:01 报告九组所选 Challenge 通过，包括复数 Schanuel；全依赖闭包 Lean 重放仍在运行。其余手稿主张及形式语义忠实性需另行审查。 Chronicle 不裁决数学正确性或优先权。"
+    - date: '2026-12-19'
+      status: partially_verified
+      evidence_level: E4
+      note:
+        en: "Sutherland's December 19 20:13 UTC update reports every check passed for all nine challenges; 14 theorems have only standard axioms. A supplementary single-process Lean whole-closure replay ran out of memory without rejecting a declaration; lean4lean whole-closure replay passed. This does not cover all manuscripts."
+        zh-CN: "Sutherland 于 UTC 12 月 19 日 20:13 更新称九组挑战全部检查通过，14 条定理仅依赖标准公理。补充的单进程 Lean 全闭包重放因内存不足未完成，未拒绝任何声明；lean4lean 全闭包重放通过。此结果不覆盖全部手稿。"
 sources:
   - id: openai-schanuel-transcendence-history
     tier: S2
@@ -85,7 +91,7 @@ sources:
     url: https://math.mit.edu/~drew/schanuel/
     primary: false
     published_date: '2026-12-12'
-    accessed_at: '2026-12-13'
+    accessed_at: '2026-12-20'
 artifacts:
   - id: openai-schanuel-transcendence-formal-scope
     kind: proof
@@ -105,6 +111,6 @@ timeline:
 tags: ["openai","lean","number-theory"]
 editorial:
   created_at: '2026-12-13'
-  last_reviewed: '2026-12-13'
+  last_reviewed: '2026-12-20'
   reviewers: []
 corrections: []
