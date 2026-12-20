@@ -2,8 +2,8 @@ schema_version: 1
 id: evt-2026-google-symmetric-q-stability
 slug: google-symmetric-q-stability
 title:
-  en: "Gemini-assisted proof of symmetric q-stability on [1/2, 9]"
-  zh-CN: "Gemini 辅助对称 q-稳定性猜想的 [1/2, 9] 证明"
+  en: "Gemini-assisted symmetric q-stability proof claim"
+  zh-CN: "研究者报告 Gemini 辅助对称 q-稳定性证明"
 dates:
   event: '2026-12-07'
   first_public_claim: '2026-12-07'
@@ -11,13 +11,13 @@ dates:
   artifact_release: '2026-12-09'
   independently_verified: null
   added_to_chronicle: '2026-12-13'
-  last_updated: '2026-12-13'
+  last_updated: '2026-12-20'
 event_types: ["discovery","formalization"]
 significance:
   tier: H1
   rationale:
-    en: "The endpoint claims settle a central sharp-range conjecture for balanced Boolean noise stability and recover the balanced Courtade–Kumar inequality. The released billion-line proof and compositional verification architecture also mark a notable change in scale of AI-assisted mathematical proof production."
-    zh-CN: "两个端点主张解决平衡布尔函数噪声稳定性的核心尖锐区间猜想，并推出平衡情形的 Courtade–Kumar 不等式。十亿行量级的证明及组合式验证架构也构成 AI 辅助数学证明生产规模的历史性变化。"
+    en: "The authors report endpoint inequalities that, if established as claimed, settle a central sharp-range conjecture for balanced Boolean noise stability and recover the balanced Courtade–Kumar inequality. The released billion-line proof and compositional verification architecture also mark a notable change in scale of AI-assisted mathematical proof production."
+    zh-CN: "作者报告两个端点不等式；若所述结论成立，将解决平衡布尔函数噪声稳定性的核心尖锐区间猜想，并推出平衡情形的 Courtade–Kumar 不等式。十亿行量级的证明及组合式验证架构也构成 AI 辅助数学证明生产规模的历史性变化。"
 mathematical_novelty:
   type: new_result
 interfaces: ["informal","formal"]
@@ -101,6 +101,6 @@ timeline:
 tags: ["lean","boolean-functions","information-theory"]
 editorial:
   created_at: '2026-12-13'
-  last_reviewed: '2026-12-13'
+  last_reviewed: '2026-12-20'
   reviewers: []
 corrections: []
