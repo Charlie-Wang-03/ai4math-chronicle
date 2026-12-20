@@ -1,0 +1,88 @@
+schema_version: 1
+id: evt-2026-deepmind-cohen-lenstra-torsion
+slug: deepmind-cohen-lenstra-torsion
+title:
+  en: "DeepMind reports Cogentic-assisted class group torsion advances"
+  zh-CN: "DeepMind 发布 Cogentic 辅助的类群挠子群研究进展"
+dates:
+  event: '2026-12-02'
+  first_public_claim: '2026-12-02'
+  paper_release: '2026-12-02'
+  artifact_release: null
+  independently_verified: null
+  added_to_chronicle: '2026-12-06'
+  last_updated: '2026-12-06'
+event_types: ["discovery","proof"]
+significance:
+  tier: H2
+  rationale:
+    en: "The average 5-torsion and second-moment results address longstanding arithmetic-statistics questions and demonstrate a concrete human–agent research workflow, beyond benchmark performance. H2 is conservative pending public formal artifacts and outside mathematical review."
+    zh-CN: "平均 5-挠子群及二阶矩结果涉及长期算术统计问题，展示超越基准测试的人机科研协作。待公开形式工件及外部数学评议，保守定为 H2。"
+mathematical_novelty:
+  type: new_result
+interfaces: ["informal"]
+claim:
+  en: "DeepMind reports that the average size of the 5-torsion subgroup of imaginary quadratic class groups equals 2 and that the second moment of 3-torsion in quadratic class groups is bounded."
+  zh-CN: "DeepMind 报告虚二次数域类群 5-挠子群平均大小为 2，且二次数域类群 3-挠子群的二阶矩有界。"
+summary:
+  en: "Google Research's Cogentic catalogue dates both papers December 2; DeepMind's repository commit cec5818 is dated December 3 at 04:18 UTC. It reports Lean formalizations with only standard axioms but says the code will be added later; the inspected directory contains the two papers and README, not Lean code."
+  zh-CN: "Google Research 的 Cogentic 目录将两篇论文标为 12 月 2 日；DeepMind 仓库提交 cec5818 为 UTC 12 月 3 日 04:18。其报告仅依赖标准公理的 Lean 形式化，但称源码稍后发布；所查目录只有两篇论文和 README，并无 Lean 代码。"
+why_it_matters:
+  en: "The results address the Cohen–Lenstra heuristics and expose a reproducible target for subsequent scrutiny of research agents."
+  zh-CN: "这些结果关联 Cohen–Lenstra 启发式，并为后续审查科研智能体提供具体目标。"
+ai_role:
+  level: human_ai_collaboration
+  description:
+    en: "DeepMind credits Cogentic using internal Gemini 4 with the advances and Aletheia 2 with assisting concept refinement."
+    zh-CN: "DeepMind 将进展归于使用内部 Gemini 4 的 Cogentic，并称 Aletheia 2 辅助概念改进。"
+human_contribution:
+  description:
+    en: "Carlo Pagano steered Cogentic and developed more flexible concepts with Aletheia 2; the effort was led by Thang Luong."
+    zh-CN: "Carlo Pagano 引导 Cogentic 并借助 Aletheia 2 发展更灵活的概念；研究由 Thang Luong 领导。"
+systems: ["gemini-4","cogentic","aletheia"]
+organizations: ["google-deepmind"]
+people: ["carlo-pagano","thang-luong"]
+problems: ["cohen-lenstra-heuristics","class-group-torsion"]
+methods: ["arithmetic-statistics","research-agent"]
+verification:
+  evidence_level: E2
+  status: paper_released
+  formal_assurance: none
+  history:
+    - date: '2026-12-02'
+      status: paper_released
+      evidence_level: E2
+      note:
+        en: "Published primary papers and human–AI attribution; publisher reports formalization but no public Lean code in inspected directory. No independent mathematical review established."
+        zh-CN: "一手论文与人机分工已公开；发布方报告形式化，但所查目录无 Lean 源码。尚未确认独立数学审查。"
+sources:
+  - id: deepmind-cohen-lenstra-torsion-source-1
+    tier: S1
+    type: paper
+    title: "DeepMind Cohen–Lenstra papers and collaboration record"
+    url: https://github.com/google-deepmind/superhuman/tree/cec5818b73529a492d37c2cdc09e45d21dd368a0/cohen_lenstra
+    primary: true
+    published_date: '2026-12-02'
+    accessed_at: '2026-12-06'
+  - id: deepmind-cohen-lenstra-torsion-source-2
+    tier: S2
+    type: official_announcement
+    title: "Google Research Cogentic release catalogue"
+    url: https://github.com/google-research/google-research/blob/master/cogentic_research_papers/README.md
+    primary: true
+    published_date: '2026-12-02'
+    accessed_at: '2026-12-06'
+artifacts: []
+relationships:
+  predecessors: []
+  successors: []
+  related: ["evt-2026-aletheia"]
+timeline:
+  featured: true
+  significance: primary
+tags: ["gemini","cogentic","number-theory"]
+editorial:
+  created_at: '2026-12-06'
+  last_reviewed: '2026-12-06'
+  reviewers: []
+corrections: []
