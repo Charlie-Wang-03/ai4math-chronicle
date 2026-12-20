@@ -13,7 +13,7 @@ why_it_matters: {"en":"Formal infrastructure in stable homotopy theory is demand
 ai_role: {"level":"unclear","description":{"en":"AxiomProver produced the referee report and Lean formalization, per Axiom.","zh-CN":"据 Axiom，AxiomProver 生成审稿报告及 Lean 形式化。"}}
 human_contribution: {"description":{"en":"Nitu Kitchloo authored the mathematical proof without AI; the Axiom team directed formalization and review.","zh-CN":"Nitu Kitchloo 在不使用 AI 的情况下完成数学证明；Axiom 团队引导形式化及审查。"}}
 systems: ["axiomprover","lean"]
-organizations: ["axiom"]
+organizations: ["axiom-math"]
 people: ["nitu-kitchloo"]
 problems: ["stable-adams-conjecture"]
 methods: ["formal-verification","homotopy-theory"]
@@ -21,7 +21,7 @@ verification: {"evidence_level":"E3","status":"under_verification","formal_assur
 sources: [{"id":"adams-announce","tier":"S2","type":"official_announcement","title":"Axiom stable Adams announcement","url":"https://axiommath.ai/research/a-50-year-tangle-in-topology-is-resolved/","primary":true,"published_date":"2026-12-14","accessed_at":"2026-12-20"},{"id":"adams-lean","tier":"S1","type":"formal_artifact","title":"StableAdams formal challenge","url":"https://github.com/AxiomMath/StableAdams/tree/7c47f828a35db6ba4bb49c7835e50ae1480ba35c","primary":true,"published_date":null,"accessed_at":"2026-12-20"}]
 artifacts: [{"id":"adams-proof","kind":"proof","title":"Stable Adams Lean project","url":"https://github.com/AxiomMath/StableAdams/tree/7c47f828a35db6ba4bb49c7835e50ae1480ba35c"}]
 relationships: {"predecessors":[],"successors":[],"related":[]}
-timeline: {"featured":false,"significance":"secondary"}
+timeline: {"featured":false,"significance":"primary"}
 tags: ["lean","axiom"]
 editorial: {"created_at":"2026-12-20","last_reviewed":"2026-12-20","reviewers":[]}
 corrections: []
