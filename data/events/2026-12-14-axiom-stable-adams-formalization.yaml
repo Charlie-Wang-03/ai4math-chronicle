@@ -1,0 +1,27 @@
+schema_version: 1
+id: "evt-2026-axiom-stable-adams-formalization"
+slug: "axiom-stable-adams-formalization"
+title: {"en":"Axiom formalizes Kitchloo's stable Adams proof","zh-CN":"Axiom 形式化 Kitchloo 的稳定 Adams 证明"}
+dates: {"event":"2026-12-14","first_public_claim":"2026-12-14","paper_release":null,"artifact_release":null,"independently_verified":null,"added_to_chronicle":"2026-12-20","last_updated":"2026-12-20"}
+event_types: ["formalization","proof"]
+significance: {"tier":"H2","rationale":{"en":"AI-assisted formalization of a new human proof in advanced stable homotopy theory is a substantial field milestone. It is distinct from an AI discovery of the conjecture's proof.","zh-CN":"对稳定同伦论中新的人类证明开展 AI 辅助形式化具有领域里程碑意义；不同于 AI 发现该猜想的证明。"}}
+mathematical_novelty: {"type":"formalization_of_known_result"}
+interfaces: ["informal","formal"]
+claim: {"en":"Axiom reports a Lean formalization of Theorem 5.12 of Nitu Kitchloo's p-local stable Adams conjecture paper, covering a stable lift and Adams-operation invariance of the p-local J-homomorphism.","zh-CN":"Axiom 报告形式化 Nitu Kitchloo 的 p-局部稳定 Adams 猜想论文定理 5.12，涵盖 p-局部 J 同态的稳定提升及 Adams 运算下的不变性。"}
+summary: {"en":"Axiom's December 14 report says the human paper was written without AI; its agents provided a referee report and generated about 1.17 million lines in 7,871 files. The README states the formal challenge and standard axiom dependence. Independent replay and semantic equivalence to the full paper have not been established here.","zh-CN":"Axiom 12 月 14 日报告人类论文未使用 AI 撰写；其智能体提供审稿报告并生成 7871 文件、约 117 万行 Lean。README 列明形式挑战及标准公理依赖。本次尚未确认独立重放和与完整论文的语义等价。"}
+why_it_matters: {"en":"Formal infrastructure in stable homotopy theory is demanding; this release exposes a research-level theorem and reusable construction to formal scrutiny.","zh-CN":"稳定同伦论形式化基础设施要求高；发布使研究级定理及可复用构造可接受形式审查。"}
+ai_role: {"level":"unclear","description":{"en":"AxiomProver produced the referee report and Lean formalization, per Axiom.","zh-CN":"据 Axiom，AxiomProver 生成审稿报告及 Lean 形式化。"}}
+human_contribution: {"description":{"en":"Nitu Kitchloo authored the mathematical proof without AI; the Axiom team directed formalization and review.","zh-CN":"Nitu Kitchloo 在不使用 AI 的情况下完成数学证明；Axiom 团队引导形式化及审查。"}}
+systems: ["axiomprover","lean"]
+organizations: ["axiom-math"]
+people: ["nitu-kitchloo"]
+problems: ["stable-adams-conjecture"]
+methods: ["formal-verification","homotopy-theory"]
+verification: {"evidence_level":"E3","status":"under_verification","formal_assurance":"machine_checked","history":[{"date":"2026-12-14","status":"under_verification","evidence_level":"E3","note":{"en":"Publisher reports kernel checking and standard axioms. Human mathematical proof and AI formalization are separately credited.","zh-CN":"发布方报告内核核验与标准公理；分别记录人类数学证明及 AI 形式化。"}}]}
+sources: [{"id":"adams-announce","tier":"S2","type":"official_announcement","title":"Axiom stable Adams announcement","url":"https://axiommath.ai/research/a-50-year-tangle-in-topology-is-resolved/","primary":true,"published_date":"2026-12-14","accessed_at":"2026-12-20"},{"id":"adams-lean","tier":"S1","type":"formal_artifact","title":"StableAdams formal challenge","url":"https://github.com/AxiomMath/StableAdams/tree/7c47f828a35db6ba4bb49c7835e50ae1480ba35c","primary":true,"published_date":null,"accessed_at":"2026-12-20"}]
+artifacts: [{"id":"adams-proof","kind":"proof","title":"Stable Adams Lean project","url":"https://github.com/AxiomMath/StableAdams/tree/7c47f828a35db6ba4bb49c7835e50ae1480ba35c"}]
+relationships: {"predecessors":[],"successors":[],"related":[]}
+timeline: {"featured":false,"significance":"primary"}
+tags: ["lean","axiom"]
+editorial: {"created_at":"2026-12-20","last_reviewed":"2026-12-20","reviewers":[]}
+corrections: []

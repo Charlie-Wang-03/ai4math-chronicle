@@ -1,0 +1,27 @@
+schema_version: 1
+id: "evt-2026-silvestre-ai-sqg-singularity-claim"
+slug: "silvestre-ai-sqg-singularity-claim"
+title: {"en":"Silvestre reports AI-generated SQG blow-up proof","zh-CN":"Silvestre 发布 AI 生成的 SQG 爆破证明主张"}
+dates: {"event":"2026-12-14","first_public_claim":"2026-12-14","paper_release":"2026-12-14","artifact_release":null,"independently_verified":null,"added_to_chronicle":"2026-12-20","last_updated":"2026-12-20"}
+event_types: ["discovery","proof","formalization"]
+significance: {"tier":"H1","rationale":{"en":"Finite-time singularity formation for smooth inviscid SQG is a central fluid PDE question. A specialist's explicit attribution of the proof ideas to AI and public formal artifact constitute a durable historical episode, not a final correctness judgment.","zh-CN":"光滑无黏 SQG 有限时间奇性形成是流体偏微分方程核心问题。领域专家明确将证明思路归于 AI 并公开形式工件，构成重要历史节点，但不是最终正确性裁决。"}}
+mathematical_novelty: {"type":"new_result"}
+interfaces: ["informal","formal"]
+claim: {"en":"Silvestre reports a smooth mean-zero periodic initial datum for the unforced inviscid surface quasi-geostrophic equation whose smooth solution develops a finite-time singularity.","zh-CN":"Silvestre 报告无外力无黏表面准地转方程存在光滑、零均值的周期初值，使其光滑解在有限时间发生奇性。"}
+summary: {"en":"The December 14 Hexagon preprint attributes the work to Astra 6.3 and Gemini Carbon and disclaims significant human proof ideas. The public Lean README reports two main targets using only standard axioms, including a maximal smooth existence time and a gradient blow-up criterion. It uses TauCeti; semantic fidelity and third-party replay are not established here. This is SQG, not Navier–Stokes or three-dimensional Euler.","zh-CN":"12 月 14 日 Hexagon 预印本将工作归于 Astra 6.3 与 Gemini Carbon，并说明作者未提出重要证明思想。公开 Lean README 报告两个主目标仅用标准公理，包括最大光滑存在时间及梯度爆破判据；依赖 TauCeti。本次尚未确认语义忠实性及第三方重放。这是 SQG，而非 Navier–Stokes 或三维 Euler。"}
+why_it_matters: {"en":"The claim links frontier AI discovery to a precise long-standing regularity question and a checkable proof development.","zh-CN":"该主张将前沿 AI 发现与明确的长期正则性问题及可核查证明工程联系起来。"}
+ai_role: {"level":"unclear","description":{"en":"The contributor names Astra 6.3 and Gemini Carbon as producing the work.","zh-CN":"提交者称工作由 Astra 6.3 与 Gemini Carbon 产生。"}}
+human_contribution: {"description":{"en":"Luis Silvestre contributed the preprint and repository and reports understanding some parts, not originating significant ideas.","zh-CN":"Luis Silvestre 提交预印本及仓库，声明理解部分内容而非提出重要思想。"}}
+systems: ["openai-astra","gemini","lean"]
+organizations: []
+people: ["luis-silvestre"]
+problems: ["surface-quasi-geostrophic-equation","finite-time-blowup"]
+methods: ["partial-differential-equations","formal-verification"]
+verification: {"evidence_level":"E3","status":"under_verification","formal_assurance":"artifact_available","history":[{"date":"2026-12-14","status":"under_verification","evidence_level":"E3","note":{"en":"Paper and proof-bearing repository available. Standard axiom claim is from the author; no independent replay established.","zh-CN":"论文及证明仓库公开。标准公理主张来自作者；尚未确认独立重放。"}}]}
+sources: [{"id":"sqg-paper","tier":"S1","type":"paper","title":"Formation of singularities for SQG","url":"https://hexagonmath.org/2612.02082v1","primary":true,"published_date":"2026-12-14","accessed_at":"2026-12-20"},{"id":"sqg-lean","tier":"S1","type":"formal_artifact","title":"SQG Lean development","url":"https://github.com/luissilvestre/sqg-lean/tree/755e0e178984c1e3c1dbb6cde032683c4e329c8e","primary":true,"published_date":null,"accessed_at":"2026-12-20"}]
+artifacts: [{"id":"sqg-proof","kind":"proof","title":"SQG Lean targets","url":"https://github.com/luissilvestre/sqg-lean/tree/755e0e178984c1e3c1dbb6cde032683c4e329c8e"}]
+relationships: {"predecessors":[],"successors":[],"related":["evt-2026-openai-navier-stokes"]}
+timeline: {"featured":true,"significance":"primary"}
+tags: ["lean","silvestre"]
+editorial: {"created_at":"2026-12-20","last_reviewed":"2026-12-20","reviewers":[]}
+corrections: []
