@@ -11,7 +11,7 @@ dates:
   artifact_release: '2026-12-12'
   independently_verified: null
   added_to_chronicle: '2026-12-13'
-  last_updated: '2026-12-13'
+  last_updated: '2026-12-20'
 event_types: ["discovery","proof","formalization"]
 significance:
   tier: H1
@@ -25,8 +25,8 @@ claim:
   en: "OpenAI claims every zero of the Dedekind zeta function of every number field in the open critical strip has real part one half; its formal scope also reports RH, primitive Dirichlet GRH and specified Hecke and Artin L-function results."
   zh-CN: "OpenAI 主张任意数域的 Dedekind ζ 函数在开临界带内的零点实部均为二分之一；形式范围亦报告 RH、原始 Dirichlet 特征的 GRH 及指定 Hecke 与 Artin L 函数结果。"
 summary:
-  en: "The December 11 manuscript was announced December 12 as family 384. Sutherland's December 12 21:00 UTC report records both ExtendedRiemannHypothesis and HeckeArtin challenge groups passing all applicable checks, five headline theorems using only the three standard axioms, and complete module replay. These are the released challenge statements, not a specialist audit of the full paper or an adjudication of other ERH claims."
-  zh-CN: "12 月 11 日版手稿于 12 月 12 日作为第 384 成果族发布。Sutherland 于 UTC 12 月 12 日 21:00 报告 ExtendedRiemannHypothesis 和 HeckeArtin 两组 Challenge 全部适用检查通过，五条核心定理仅依赖三项标准公理，且逐模块重放通过。这是公开 Challenge 命题的核验，不是整篇手稿的专家审计，也不裁决其他 ERH 主张。"
+  en: "The December 11 manuscript was announced December 12 as family 384. Sutherland's December 12 21:00 UTC report records both ExtendedRiemannHypothesis and HeckeArtin challenge groups passing all applicable checks, five headline theorems using only the three standard axioms, and complete module replay. These are the released challenge statements, not a specialist audit of the full paper or an adjudication of other ERH claims. Sutherland's December 14 01:05 UTC update reports both ERH and HeckeArtin challenges passed every check; all five theorems use standard axioms. Both per-module replays accepted 2,008 modules, including 927 additional abc modules. This is not an adjudication of the earlier competing claims."
+  zh-CN: "12 月 11 日版手稿于 12 月 12 日作为第 384 成果族发布。Sutherland 于 UTC 12 月 12 日 21:00 报告 ExtendedRiemannHypothesis 和 HeckeArtin 两组 Challenge 全部适用检查通过，五条核心定理仅依赖三项标准公理，且逐模块重放通过。这是公开 Challenge 命题的核验，不是整篇手稿的专家审计，也不裁决其他 ERH 主张。 Sutherland 于 UTC 12 月 14 日 01:05 更新称 ERH 与 HeckeArtin 两组挑战全部检查通过，五条定理仅用标准公理。两种逐模块重放均接受 2008 个模块，其中 927 个为额外 abc 模块。不裁决较早的竞争性主张。"
 why_it_matters:
   en: "The all-field statement has a materially broader scope than the prior totally-real and CM-field claim and supports a distinct historical event."
   zh-CN: "任意数域的命题较此前全实数域与 CM 域主张具有实质更广的范围，支持独立历史事件。"
@@ -61,6 +61,12 @@ verification:
       note:
         en: "The December 11 manuscript was announced December 12 as family 384. Sutherland's December 12 21:00 UTC report records both ExtendedRiemannHypothesis and HeckeArtin challenge groups passing all applicable checks, five headline theorems using only the three standard axioms, and complete module replay. These are the released challenge statements, not a specialist audit of the full paper or an adjudication of other ERH claims. Chronicle does not decide mathematical correctness or priority."
         zh-CN: "12 月 11 日版手稿于 12 月 12 日作为第 384 成果族发布。Sutherland 于 UTC 12 月 12 日 21:00 报告 ExtendedRiemannHypothesis 和 HeckeArtin 两组 Challenge 全部适用检查通过，五条核心定理仅依赖三项标准公理，且逐模块重放通过。这是公开 Challenge 命题的核验，不是整篇手稿的专家审计，也不裁决其他 ERH 主张。 Chronicle 不裁决数学正确性或优先权。"
+    - date: '2026-12-14'
+      status: partially_verified
+      evidence_level: E4
+      note:
+        en: "Sutherland's December 14 01:05 UTC update reports both ERH and HeckeArtin challenges passed every check; all five theorems use standard axioms. Both per-module replays accepted 2,008 modules, including 927 additional abc modules. This is not an adjudication of the earlier competing claims."
+        zh-CN: "Sutherland 于 UTC 12 月 14 日 01:05 更新称 ERH 与 HeckeArtin 两组挑战全部检查通过，五条定理仅用标准公理。两种逐模块重放均接受 2008 个模块，其中 927 个为额外 abc 模块。不裁决较早的竞争性主张。"
 sources:
   - id: openai-extended-riemann-all-fields-history
     tier: S2
@@ -85,7 +91,7 @@ sources:
     url: https://math.mit.edu/~drew/erh/
     primary: false
     published_date: '2026-12-12'
-    accessed_at: '2026-12-13'
+    accessed_at: '2026-12-20'
 artifacts:
   - id: openai-extended-riemann-all-fields-formal-scope
     kind: proof
@@ -105,6 +111,6 @@ timeline:
 tags: ["openai","lean","number-theory"]
 editorial:
   created_at: '2026-12-13'
-  last_reviewed: '2026-12-13'
+  last_reviewed: '2026-12-20'
   reviewers: []
 corrections: []
