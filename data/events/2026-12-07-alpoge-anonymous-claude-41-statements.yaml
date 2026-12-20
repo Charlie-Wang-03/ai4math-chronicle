@@ -1,0 +1,27 @@
+schema_version: 1
+id: "evt-2026-alpoge-anonymous-claude-41-statements"
+slug: "alpoge-anonymous-claude-41-statements"
+title: {"en":"Alpöge–Anonymous–Claude: 41 mathematical proof claims","zh-CN":"Alpöge–Anonymous–Claude 公布 41 项数学证明主张"}
+dates: {"event":"2026-12-07","first_public_claim":"2026-12-07","paper_release":null,"artifact_release":null,"independently_verified":null,"added_to_chronicle":"2026-12-20","last_updated":"2026-12-20"}
+event_types: ["discovery","proof","formalization"]
+significance: {"tier":"H1","rationale":{"en":"A distinct release spanning longstanding conjectures in Diophantine geometry, number theory and algebra, with extensive proof artifacts independently checked, constitutes an important AI-assisted mathematics milestone without deciding precedence.","zh-CN":"这一独立发布涉及丢番图几何、数论与代数的长期猜想，并具有经过独立检查的大规模证明工件，构成重要 AI 辅助数学历史节点，但不裁决优先权。"}}
+mathematical_novelty: {"type":"new_result"}
+interfaces: ["formal"]
+claim: {"en":"The statement release includes abc, effective Mordell and Faltings, Bombieri–Lang, Vojta, Zilber–Pink, Artin holomorphy, ERH and other claims. The independent audit matches proofs to the 41 published formal statements or their named parts.","zh-CN":"命题发布涉及 abc、有效 Mordell 与 Faltings、Bombieri–Lang、Vojta、Zilber–Pink、Artin 整性、ERH 等主张。独立审计将证明与已公布的 41 项形式命题或其命名组成部分匹配。"}
+summary: {"en":"Alpöge announced 41 formal statements on December 7. Sutherland received the 14 original archives on December 12; the original-release audit reported December 14 that all 41 statements pass the completed checks, while some checkers reached resource limits. A readable edition rearranges modules, renames identifiers, and makes 12 compatibility edits. The December 16 report records 59 theorems in 56 proof files, 448 successful target checks, 50 successful whole-closure replays and standard axioms; additional theorems were checked separately. Formal statement fidelity and historical priority remain distinct questions.","zh-CN":"Alpöge 于 12 月 7 日公开 41 项形式命题。Sutherland 于 12 月 12 日收到 14 个原始归档；12 月 14 日的原版审计报告称全部 41 项命题通过已完成的检查，部分检查器达到资源限制。可读版重排模块、重命名标识符并作 12 处兼容性修改。12 月 16 日报告记载 56 个证明文件中的 59 条定理、448 项目标检查及 50 次全依赖闭包重放均成功，目标仅用标准公理；其他定理另行核验。形式命题的语义忠实性和历史优先权仍是独立问题。"}
+why_it_matters: {"en":"Inspectable original archives and replay logs permit comparison with precise formal claims; a distinct proof release is historically relevant even where topics overlap with other organizations.","zh-CN":"可检查的原始归档及重放日志支持对精确形式主张的审查；即使数学主题与其他机构重叠，分别公开的证明工件仍具有历史记录价值。"}
+ai_role: {"level":"unclear","description":{"en":"Sources credit Claude together with Alpöge and an anonymous collaborator; exact task division and independence from other work have not been established.","zh-CN":"来源将贡献归于 Claude、Alpöge 与匿名合作者；具体分工及与其他研究的独立性尚未确认。"}}
+human_contribution: {"description":{"en":"Alpöge and the anonymous collaborator are credited by the verification project; Sutherland documented independent checks using Claude Code. No inference about the anonymous person's identity or priority is made.","zh-CN":"核验项目列明 Alpöge 与匿名合作者；Sutherland 借助 Claude Code 记录独立检查。不推断匿名者身份或优先权。"}}
+systems: ["claude","lean"]
+organizations: []
+people: ["levent-alpoge","andrew-sutherland"]
+problems: ["abc-conjecture","extended-riemann-hypothesis","vojta-conjecture","zilber-pink-conjecture"]
+methods: ["formal-verification","number-theory"]
+verification: {"evidence_level":"E4","status":"partially_verified","formal_assurance":"independently_replayed","history":[{"date":"2026-12-07","status":"under_verification","evidence_level":"E2","note":{"en":"Formal statements publicly announced; not yet a verified proof release.","zh-CN":"公开形式命题，尚非已核验的证明发布。"}},{"date":"2026-12-16","status":"partially_verified","evidence_level":"E4","note":{"en":"Independent verification reports all target checks and whole-closure replays on the readable edition pass. No semantic or priority adjudication.","zh-CN":"独立核验报告可读版所有目标检查及全依赖闭包重放通过。不裁决数学语义或优先权。"}}]}
+sources: [{"id":"aac-statements","tier":"S1","type":"formal_artifact","title":"Original statement archive","url":"https://alpo.ge/statements_only.tar.gz","primary":true,"published_date":"2026-12-07","accessed_at":"2026-12-20"},{"id":"aac-repo","tier":"S1","type":"formal_artifact","title":"Original archives and readable edition","url":"https://github.com/AndrewVSutherland/alpoge-anon-claude","primary":false,"published_date":null,"accessed_at":"2026-12-20"},{"id":"aac-mit-original","tier":"S3","type":"independent_analysis","title":"MIT original-release verification","url":"https://math.mit.edu/~drew/alpoge-anon-claude/release/","primary":false,"published_date":"2026-12-14","accessed_at":"2026-12-20"},{"id":"aac-mit-readable","tier":"S3","type":"independent_analysis","title":"MIT readable-edition verification","url":"https://math.mit.edu/~drew/alpoge-anon-claude/","primary":false,"published_date":"2026-12-16","accessed_at":"2026-12-20"}]
+artifacts: [{"id":"aac-original-readable","kind":"proof","title":"Original and readable Lean proof archives","url":"https://github.com/AndrewVSutherland/alpoge-anon-claude"}]
+relationships: {"predecessors":[],"successors":[],"related":[]}
+timeline: {"featured":true,"significance":"primary"}
+tags: ["lean","number-theory","claude"]
+editorial: {"created_at":"2026-12-20","last_reviewed":"2026-12-20","reviewers":[]}
+corrections: []
