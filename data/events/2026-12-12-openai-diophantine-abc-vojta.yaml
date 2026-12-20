@@ -11,7 +11,7 @@ dates:
   artifact_release: '2026-12-12'
   independently_verified: null
   added_to_chronicle: '2026-12-13'
-  last_updated: '2026-12-13'
+  last_updated: '2026-12-20'
 event_types: ["discovery","proof","formalization"]
 significance:
   tier: H1
@@ -25,8 +25,8 @@ claim:
   en: "OpenAI reports explicit integer abc bounds, number-field abc, truncated Vojta inequalities and strong Bombieri–Lang consequences, and effective mixed Shimura Zilber–Pink results."
   zh-CN: "OpenAI 报告整数 abc 显式界、数域 abc、Vojta 截断高度不等式及强 Bombieri–Lang 推论，以及混合 Shimura 簇的有效 Zilber–Pink 结果。"
 summary:
-  en: "Three manuscripts dated December 11 were announced December 12. OpenAI's history also records Alpöge's December 7 announcement with a colleague using Claude and a statement-only Lean archive, not a published proof. No priority or independence adjudication is made here. Sutherland's December 12 21:39 UTC report says ClassicalABC, EffectiveABC and SharpHigherABC passed all checks; MinimalFourTermException failed two Comparator versions on an auxiliary proof-term mismatch, while all kernels accepted it and statement-comparison modes passed. Vojta and Zilber–Pink are not covered by that abc report."
-  zh-CN: "三篇 12 月 11 日版手稿于 12 月 12 日发布。OpenAI 发布历史亦记录 Alpöge 于 12 月 7 日宣布与合作者使用 Claude 获得若干结果，并提供仅含命题的 Lean 归档，而非公开证明。本条不裁决优先权或独立性。Sutherland 于 UTC 12 月 12 日 21:39 报告 ClassicalABC、EffectiveABC、SharpHigherABC 全部检查通过；MinimalFourTermException 因辅助证明项不同未通过两个版本 Comparator，但各内核接受且命题比较模式通过。该 abc 报告不覆盖 Vojta 与 Zilber–Pink。"
+  en: "Three manuscripts dated December 11 were announced December 12. OpenAI's history also records Alpöge's December 7 announcement with a colleague using Claude and a statement-only Lean archive, not a published proof. No priority or independence adjudication is made here. Sutherland's December 12 21:39 UTC report says ClassicalABC, EffectiveABC and SharpHigherABC passed all checks; MinimalFourTermException failed two Comparator versions on an auxiliary proof-term mismatch, while all kernels accepted it and statement-comparison modes passed. Vojta and Zilber–Pink are not covered by that abc report. On December 15 at 14:23 UTC, Sutherland reported all four abc challenges passed after OpenAI aligned the auxiliary instance in MinimalFourTermException's challenge; solution exports were byte-identical to December 12. All 1,189 modules passed both module replays. No claim about Vojta/Zilber–Pink coverage is added."
+  zh-CN: "三篇 12 月 11 日版手稿于 12 月 12 日发布。OpenAI 发布历史亦记录 Alpöge 于 12 月 7 日宣布与合作者使用 Claude 获得若干结果，并提供仅含命题的 Lean 归档，而非公开证明。本条不裁决优先权或独立性。Sutherland 于 UTC 12 月 12 日 21:39 报告 ClassicalABC、EffectiveABC、SharpHigherABC 全部检查通过；MinimalFourTermException 因辅助证明项不同未通过两个版本 Comparator，但各内核接受且命题比较模式通过。该 abc 报告不覆盖 Vojta 与 Zilber–Pink。 UTC 12 月 15 日 14:23，Sutherland 报告 OpenAI 对齐 MinimalFourTermException 挑战中的辅助实例后，四组 abc 挑战全部通过；解答导出与 12 月 12 日逐字节一致。1189 个模块均通过两种逐模块重放。未扩大至 Vojta 与 Zilber–Pink 核验范围。"
 why_it_matters:
   en: "Effective bounds and arithmetic finiteness principles are foundational to Diophantine geometry. Publicly inspectable targets distinguish this release from earlier statement-only claims."
   zh-CN: "有效界与算术有限性原理是丢番图几何基础。公开可核查的证明目标使此次发布有别于此前仅公布命题的主张。"
@@ -61,6 +61,12 @@ verification:
       note:
         en: "Three manuscripts dated December 11 were announced December 12. OpenAI's history also records Alpöge's December 7 announcement with a colleague using Claude and a statement-only Lean archive, not a published proof. No priority or independence adjudication is made here. Sutherland's December 12 21:39 UTC report says ClassicalABC, EffectiveABC and SharpHigherABC passed all checks; MinimalFourTermException failed two Comparator versions on an auxiliary proof-term mismatch, while all kernels accepted it and statement-comparison modes passed. Vojta and Zilber–Pink are not covered by that abc report. Chronicle does not decide mathematical correctness or priority."
         zh-CN: "三篇 12 月 11 日版手稿于 12 月 12 日发布。OpenAI 发布历史亦记录 Alpöge 于 12 月 7 日宣布与合作者使用 Claude 获得若干结果，并提供仅含命题的 Lean 归档，而非公开证明。本条不裁决优先权或独立性。Sutherland 于 UTC 12 月 12 日 21:39 报告 ClassicalABC、EffectiveABC、SharpHigherABC 全部检查通过；MinimalFourTermException 因辅助证明项不同未通过两个版本 Comparator，但各内核接受且命题比较模式通过。该 abc 报告不覆盖 Vojta 与 Zilber–Pink。 Chronicle 不裁决数学正确性或优先权。"
+    - date: '2026-12-15'
+      status: partially_verified
+      evidence_level: E4
+      note:
+        en: "On December 15 at 14:23 UTC, Sutherland reported all four abc challenges passed after OpenAI aligned the auxiliary instance in MinimalFourTermException's challenge; solution exports were byte-identical to December 12. All 1,189 modules passed both module replays. No claim about Vojta/Zilber–Pink coverage is added."
+        zh-CN: "UTC 12 月 15 日 14:23，Sutherland 报告 OpenAI 对齐 MinimalFourTermException 挑战中的辅助实例后，四组 abc 挑战全部通过；解答导出与 12 月 12 日逐字节一致。1189 个模块均通过两种逐模块重放。未扩大至 Vojta 与 Zilber–Pink 核验范围。"
 sources:
   - id: openai-diophantine-abc-vojta-history
     tier: S2
@@ -85,7 +91,7 @@ sources:
     url: https://math.mit.edu/~drew/abc/
     primary: false
     published_date: '2026-12-12'
-    accessed_at: '2026-12-13'
+    accessed_at: '2026-12-20'
 artifacts:
   - id: openai-diophantine-abc-vojta-formal-scope
     kind: proof
@@ -105,6 +111,6 @@ timeline:
 tags: ["openai","lean","number-theory"]
 editorial:
   created_at: '2026-12-13'
-  last_reviewed: '2026-12-13'
+  last_reviewed: '2026-12-20'
   reviewers: []
 corrections: []
