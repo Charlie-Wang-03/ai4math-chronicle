@@ -1,0 +1,84 @@
+schema_version: 1
+id: evt-2026-armstrong-bou-rabee-fpp-lean
+slug: armstrong-bou-rabee-fpp-lean
+title:
+  en: "AI-assisted planar first-passage percolation proofs released"
+  zh-CN: "人机协作发布平面首次通过渗流证明及 Lean 工件"
+dates:
+  event: '2026-12-04'
+  first_public_claim: '2026-12-04'
+  paper_release: null
+  artifact_release: null
+  independently_verified: null
+  added_to_chronicle: '2026-12-06'
+  last_updated: '2026-12-06'
+event_types: ["discovery","proof","formalization"]
+significance:
+  tier: H2
+  rationale:
+    en: "A domain-expert-led effort extends reported earlier AI mathematical work to more general weight laws, including previously unformalized ingredients and results. The linkage of research advances, explicit assumptions and formal verification is a field-level milestone."
+    zh-CN: "领域专家引导的工作将此前 AI 数学研究主张扩展至更一般权重分布，并形式化此前未形式化的基础及结论。研究进展、显式假设及形式核验的结合具有领域里程碑意义。"
+mathematical_novelty:
+  type: new_result
+interfaces: ["formal","informal"]
+claim:
+  en: "The team reports differentiability and strict convexity of the planar first-passage percolation limit shape under stated independent-weight conditions, and absence of bigeodesics under stated independent and certain stationary dependent-weight assumptions."
+  zh-CN: "团队报告在指定独立权重条件下平面首次通过渗流极限形状的可微性及严格凸性，以及指定独立与部分平稳相关权重条件下不存在双向无限测地线。"
+summary:
+  en: "Scott Armstrong publicly described the work on December 4, after the December 3 UTC revision 9e730be; the Git history includes November 28 initial release-labelled commits, so the Event records the later announced general-law advance, not the first source commit. The repository attributes paper and Lean writing to AI agents, reports standard-axiom-only proofs and says no human has checked the written proofs. It compares the new results with OpenAI's earlier preprints; Chronicle does not adjudicate its criticism of those papers."
+  zh-CN: "Scott Armstrong 于 12 月 4 日公开介绍该工作，此前 UTC 12 月 3 日提交 9e730be 更新了相关结论。Git 历史包含 11 月 28 日初始版本提交，因此本条记录后来公告的一般分布进展，而非首次源码提交。仓库将论文及 Lean 编写归于 AI 智能体，报告仅依赖标准公理，并说明无人类检查书面证明。其比较了 OpenAI 早期预印本；Chronicle 不裁决其对那些论文的批评。"
+why_it_matters:
+  en: "The work links human selection of mathematical statements, new agent-produced arguments and formal verification in probability research."
+  zh-CN: "该工作连接人类选择数学命题、智能体产生新论证及概率论研究的形式核验。"
+ai_role:
+  level: human_ai_collaboration
+  description:
+    en: "The team states AI agents wrote the paper and Lean proofs."
+    zh-CN: "团队称 AI 智能体编写论文与 Lean 证明。"
+human_contribution:
+  description:
+    en: "Scott Armstrong and Ahmed Bou-Rabee directed the research; the README says Armstrong approved Lean statements, but no human checked the proofs in prose."
+    zh-CN: "Scott Armstrong 与 Ahmed Bou-Rabee 引导研究；README 称 Armstrong 批准 Lean 命题，但无人类检查文字证明。"
+systems: ["lean"]
+organizations: []
+people: ["scott-armstrong","ahmed-bou-rabee"]
+problems: ["first-passage-percolation","limit-shape-regularity","bigeodesics"]
+methods: ["probability","formal-verification"]
+verification:
+  evidence_level: E3
+  status: under_verification
+  formal_assurance: artifact_available
+  history:
+    - date: '2026-12-04'
+      status: under_verification
+      evidence_level: E3
+      note:
+        en: "Public paper and Lean project at the stated revision; publisher reports verification. No independent replay or mathematical adjudication of comparison with earlier papers."
+        zh-CN: "指定修订版本的论文和 Lean 工程已公开；发布方报告核验。未确认独立重放，也不裁决与此前论文的数学比较。"
+sources:
+  - id: armstrong-bou-rabee-fpp-lean-source-1
+    tier: S1
+    type: formal_artifact
+    title: "FPP-Geodesics paper and Lean project"
+    url: https://github.com/nitromannitol/FPP-Geodesics/tree/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd
+    primary: true
+    published_date: '2026-12-03'
+    accessed_at: '2026-12-06'
+artifacts:
+  - id: armstrong-bou-rabee-fpp-lean-artifact-1
+    kind: proof
+    title: "Lean project and comparator statements"
+    url: https://github.com/nitromannitol/FPP-Geodesics/tree/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd
+relationships:
+  predecessors: []
+  successors: []
+  related: ["evt-2026-openai-math-release"]
+timeline:
+  featured: true
+  significance: primary
+tags: ["lean","probability","human-ai-collaboration"]
+editorial:
+  created_at: '2026-12-06'
+  last_reviewed: '2026-12-06'
+  reviewers: []
+corrections: []
