@@ -21,7 +21,7 @@ verification: {"evidence_level":"E3","status":"under_verification","formal_assur
 sources: [{"id":"qt-announcement","tier":"S2","type":"official_announcement","title":"Tools for building a golden library for all of mathematics","url":"https://www.anthropic.com/research/tools-for-a-golden-library","primary":true,"published_date":"2026-12-23","accessed_at":"2026-12-27"},{"id":"qt-source","tier":"S1","type":"formal_artifact","title":"Quantum topology in Lean","url":"https://github.com/formal-math-library/quantum-topology/tree/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf","primary":true,"published_date":null,"accessed_at":"2026-12-27"}]
 artifacts: [{"id":"qt-library","kind":"proof","title":"Quantum topology Lean library and audits","url":"https://github.com/formal-math-library/quantum-topology/tree/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf"}]
 relationships: {"predecessors":[],"successors":[],"related":[]}
-timeline: {"featured":false,"significance":"secondary"}
+timeline: {"featured":false,"significance":"primary"}
 tags: ["lean","quantum-topology","formalization"]
 editorial: {"created_at":"2026-12-27","last_reviewed":"2026-12-27","reviewers":[]}
 corrections: []
