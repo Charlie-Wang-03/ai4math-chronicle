@@ -21,7 +21,7 @@ verification: {"evidence_level":"E3","status":"under_verification","formal_assur
 sources: [{"id":"bchm-announcement","tier":"S2","type":"official_announcement","title":"Existence of Minimal Models, Formalized in Lean","url":"https://axiommath.ai/research/bchm-formalization/","primary":true,"published_date":"2026-12-21","accessed_at":"2026-12-27"},{"id":"bchm-code","tier":"S1","type":"formal_artifact","title":"BCHM Lean development","url":"https://github.com/AxiomMath/BCHM/tree/0fd9c426553b6fa0f99f25a52f5cbb83c2fb7e8d","primary":true,"published_date":"2026-12-21","accessed_at":"2026-12-27"},{"id":"bchm-original","tier":"S1","type":"paper","title":"Existence of minimal models for varieties of log general type","url":"https://arxiv.org/abs/math/0610203","primary":true,"published_date":null,"accessed_at":"2026-12-27"}]
 artifacts: [{"id":"bchm-lean","kind":"proof","title":"BCHM source and challenges","url":"https://github.com/AxiomMath/BCHM/tree/0fd9c426553b6fa0f99f25a52f5cbb83c2fb7e8d"}]
 relationships: {"predecessors":[],"successors":[],"related":["evt-2026-axiom-mmp-lean"]}
-timeline: {"featured":false,"significance":"secondary"}
+timeline: {"featured":false,"significance":"primary"}
 tags: ["lean","algebraic-geometry","formalization"]
 editorial: {"created_at":"2026-12-27","last_reviewed":"2026-12-27","reviewers":[]}
 corrections: []
