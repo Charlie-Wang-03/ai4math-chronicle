@@ -1,0 +1,27 @@
+schema_version: 1
+id: "evt-2026-axiom-bchm-lean"
+slug: "axiom-bchm-lean"
+title: {"en":"Axiom releases BCHM theorem formalization","zh-CN":"Axiom 发布 BCHM 定理形式化"}
+dates: {"event":"2026-12-21","first_public_claim":"2026-12-21","paper_release":null,"artifact_release":"2026-12-21","independently_verified":null,"added_to_chronicle":"2026-12-27","last_updated":"2026-12-27"}
+event_types: ["formalization","proof"]
+significance: {"tier":"H2","rationale":{"en":"BCHM is a foundational theorem of modern birational geometry. The release adds arbitrary-dimensional existence and finite generation targets by reusing the prior MMP and Stacks developments, a substantial domain-level formalization milestone distinct from the fourfold termination claim.","zh-CN":"BCHM 是现代双有理几何的基础定理；此次复用 MMP 与 Stacks 工程，增加任意维存在性和有限生成目标，是不同于四维终止性主张的领域形式化里程碑。"}}
+mathematical_novelty: {"type":"formalization_of_known_result"}
+interfaces: ["informal","formal"]
+claim: {"en":"Axiom reports Lean formalization of the three parts of BCHM Theorem 1.2 over complex varieties under the stated klt and positivity hypotheses, and finite generation of the canonical ring for smooth proper complex varieties.","zh-CN":"Axiom 报告在所列 klt 与正性假设下形式化复代数簇 BCHM 定理 1.2 的三部分，以及光滑固有复代数簇典范环的有限生成性。"}
+summary: {"en":"The December 21 announcement reports about 800,000 added Lean lines and a blueprint of the A–F inductive dependencies assigned to parallel AI agents. The pinned README provides proof modules and a separate challenge and solution for the canonical ring. A challenge placeholder is not itself a proof. Independent build, axiom audit and semantic fidelity are not established here.","zh-CN":"12 月 21 日公告报告新增约 80 万行 Lean，并将 A–F 归纳依赖蓝图分配给并行 AI 智能体。固定版本 README 给出证明模块及典范环独立 Challenge/Solution；挑战占位并非证明。本次未确认独立构建、公理审计及语义忠实性。"}
+why_it_matters: {"en":"Reusable classical foundations allow complex research-level results to be formalized with explicit dependencies.","zh-CN":"可复用的经典基础库使复杂研究级结论能够以显式依赖关系进行形式化。"}
+ai_role: {"level":"human_ai_collaboration","description":{"en":"Axiom reports AI agents formalized the components in parallel from a blueprint.","zh-CN":"Axiom 报告 AI 智能体依蓝图并行形式化各组件。"}}
+human_contribution: {"description":{"en":"Birkar, Cascini, Hacon and McKernan supplied the original human theorem and proof; Axiom organized the formalization using Mathlib and Stacks. Exact individual formalization contributions are not disclosed.","zh-CN":"Birkar、Cascini、Hacon 和 McKernan 完成原始人类数学定理和证明；Axiom 组织形式化并复用 Mathlib 和 Stacks。具体个人形式化分工未披露。"}}
+systems: ["axiomprover","lean","mathlib"]
+organizations: ["axiom-math"]
+people: []
+problems: ["minimal-model-program","bchm-theorem"]
+methods: ["formal-verification","birational-geometry"]
+verification: {"evidence_level":"E3","status":"under_verification","formal_assurance":"artifact_available","history":[{"date":"2026-12-21","status":"under_verification","evidence_level":"E3","note":{"en":"Official announcement and public pinned proof source; no independent replay or full assumption audit established.","zh-CN":"官方公告及固定版本公开证明源码；未确认独立重放或完整假设审计。"}}]}
+sources: [{"id":"bchm-announcement","tier":"S2","type":"official_announcement","title":"Existence of Minimal Models, Formalized in Lean","url":"https://axiommath.ai/research/bchm-formalization/","primary":true,"published_date":"2026-12-21","accessed_at":"2026-12-27"},{"id":"bchm-code","tier":"S1","type":"formal_artifact","title":"BCHM Lean development","url":"https://github.com/AxiomMath/BCHM/tree/0fd9c426553b6fa0f99f25a52f5cbb83c2fb7e8d","primary":true,"published_date":"2026-12-21","accessed_at":"2026-12-27"},{"id":"bchm-original","tier":"S1","type":"paper","title":"Existence of minimal models for varieties of log general type","url":"https://arxiv.org/abs/math/0610203","primary":true,"published_date":null,"accessed_at":"2026-12-27"}]
+artifacts: [{"id":"bchm-lean","kind":"proof","title":"BCHM source and challenges","url":"https://github.com/AxiomMath/BCHM/tree/0fd9c426553b6fa0f99f25a52f5cbb83c2fb7e8d"}]
+relationships: {"predecessors":[],"successors":[],"related":["evt-2026-axiom-mmp-lean"]}
+timeline: {"featured":false,"significance":"secondary"}
+tags: ["lean","algebraic-geometry","formalization"]
+editorial: {"created_at":"2026-12-27","last_reviewed":"2026-12-27","reviewers":[]}
+corrections: []
