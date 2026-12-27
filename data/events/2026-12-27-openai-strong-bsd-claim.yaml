@@ -1,0 +1,27 @@
+schema_version: 1
+id: "evt-2026-openai-strong-bsd-claim"
+slug: "openai-strong-bsd-claim"
+title: {"en":"OpenAI releases strong BSD proof claim","zh-CN":"OpenAI 发布强 BSD 猜想证明主张"}
+dates: {"event":"2026-12-27","first_public_claim":"2026-12-27","paper_release":"2026-12-27","artifact_release":"2026-12-27","independently_verified":null,"added_to_chronicle":"2026-12-27","last_updated":"2026-12-27"}
+event_types: ["discovery","proof","formalization"]
+significance: {"tier":"H1","rationale":{"en":"The new family claims the leading coefficient formula for abelian varieties over number fields, beyond family 386's rank statement over Q. The release and formal targets mark a distinct major milestone in AI-assisted arithmetic geometry; no correctness or priority verdict is implied.","zh-CN":"新成果族主张数域上阿贝尔簇的首项系数公式，超出第 386 成果族的有理数域秩命题。公开发布和形式目标构成 AI 算术几何中不同的重大节点，不代表数学正确性或优先权裁决。"}}
+mathematical_novelty: {"type":"new_result"}
+interfaces: ["informal","formal"]
+claim: {"en":"OpenAI claims the analytic rank and exact BSD leading coefficient formula for every abelian variety over a number field, with specified formal targets for elliptic curves, Artin-twisted ranks and other arithmetic results.","zh-CN":"OpenAI 主张任意数域上阿贝尔簇的解析秩及 BSD 精确首项系数公式，并公开椭圆曲线、Artin 扭曲秩及其他算术结果的指定形式目标。"}
+summary: {"en":"Eight manuscripts are dated December 25 in family 387; PR 11 merged at 07:10 UTC on December 27. The formal scope lists 11 Comparator targets, including the strong formula over Q and number fields. The equivariant target covers order of vanishing, not the twisted leading coefficient; identification of period-characterized zeta classes with Kato's original classes requires comparisons outside Lean. Independent replay of family 387 is not established here; earlier family 386 checks do not certify it.","zh-CN":"第 387 成果族八篇手稿标注 12 月 25 日；PR 11 于 UTC 12 月 27 日 07:10 合并。形式范围列出 11 项 Comparator 目标，包括有理数域和数域强公式。等变目标仅涉及零点阶数而非扭曲首项系数；由周期刻画的 ζ 类与 Kato 原始类的识别需要 Lean 外部比较。本次未确认第 387 成果族独立重放；此前第 386 成果族的核验不能证明本次结果。"}
+why_it_matters: {"en":"The refined formula links L-value leading terms to periods, regulators, Tamagawa numbers, torsion and Tate–Shafarevich groups, beyond the rank equality.","zh-CN":"精细公式将 L 函数首项与周期、调节子、Tamagawa 数、挠子及 Tate–Shafarevich 群联系起来，超出秩相等命题。"}
+ai_role: {"level":"unclear","description":{"en":"The collection is attributed by OpenAI to its internal model; family-specific model and human intervention details are not disclosed.","zh-CN":"OpenAI 将成果库归于内部模型；未披露该成果族的具体模型和人工干预细节。"}}
+human_contribution: {"description":{"en":"OpenAI selected and published the manuscripts and formal targets; independent specialist review and proof authorship breakdown remain unestablished.","zh-CN":"OpenAI 选编并发布手稿及形式目标；独立专家审查及具体证明分工尚未确认。"}}
+systems: ["openai-internal-math-model","lean"]
+organizations: ["openai"]
+people: []
+problems: ["birch-swinnerton-dyer-conjecture","tate-shafarevich-group"]
+methods: ["number-theory","formal-verification"]
+verification: {"evidence_level":"E3","status":"under_verification","formal_assurance":"artifact_available","history":[{"date":"2026-12-27","status":"under_verification","evidence_level":"E3","note":{"en":"Public PR and formal scope support the attributed new claim. No independent family 387 replay or semantic audit is established.","zh-CN":"公开 PR 和形式范围支持归属明确的新主张，尚未确认第 387 成果族独立重放或语义审计。"}}]}
+sources: [{"id":"strong-bsd-release","tier":"S2","type":"official_announcement","title":"Family 387 public merge","url":"https://github.com/openai/math/pull/11","primary":true,"published_date":"2026-12-27","accessed_at":"2026-12-27"},{"id":"strong-bsd-scope","tier":"S1","type":"formal_artifact","title":"Family 387 Lean scope","url":"https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md","primary":true,"published_date":"2026-12-27","accessed_at":"2026-12-27"}]
+artifacts: [{"id":"strong-bsd-formal-targets","kind":"proof","title":"Lean scope and challenges","url":"https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md"}]
+relationships: {"predecessors":[],"successors":[],"related":["evt-2026-openai-bsd-rank-claim","evt-2026-openai-math-release"]}
+timeline: {"featured":true,"significance":"primary"}
+tags: ["lean","openai","number-theory"]
+editorial: {"created_at":"2026-12-27","last_reviewed":"2026-12-27","reviewers":[]}
+corrections: []
