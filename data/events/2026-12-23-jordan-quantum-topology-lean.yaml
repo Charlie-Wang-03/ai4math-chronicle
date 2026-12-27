@@ -1,0 +1,27 @@
+schema_version: 1
+id: "evt-2026-jordan-quantum-topology-lean"
+slug: "jordan-quantum-topology-lean"
+title: {"en":"Jordan and Anthropic release quantum topology Lean library","zh-CN":"Jordan 与 Anthropic 发布量子拓扑 Lean 库"}
+dates: {"event":"2026-12-23","first_public_claim":"2026-12-23","paper_release":null,"artifact_release":null,"independently_verified":null,"added_to_chronicle":"2026-12-27","last_updated":"2026-12-27"}
+event_types: ["formalization","infrastructure"]
+significance: {"tier":"H2","rationale":{"en":"A large research-level quantum topology library combines explicit literature-to-definition checks, statement/proof separation and semantic audits. Its documented faults and review process are substantive infrastructure progress beyond raw corpus size.","zh-CN":"研究级量子拓扑库结合显式文献定义对照、命题与证明分离及语义审计；其公开缺陷及审查流程构成超出单纯语料规模的实质基础设施进展。"}}
+mathematical_novelty: {"type":"formalization_of_known_result"}
+interfaces: ["informal","formal"]
+claim: {"en":"David Jordan and Anthropic collaborators report a Lean library covering quantum topology, tensor categories, topological field theory and adjacent mathematics, with a toolkit for auditing formalization.","zh-CN":"David Jordan 与 Anthropic 合作者报告覆盖量子拓扑、张量范畴、拓扑场论及相邻数学的 Lean 库，并公开形式化审计工具。"}
+summary: {"en":"The December 23 announcement and pinned README describe 1,819 proved results and 421 landmark groups. The README counts 380 fully proved groups and 34 more containing unproved conjectures; 412 groups are called finished by AI-assisted definition audits, not all proved. The source reports 77 million lines, standard axioms for checked results, distributed builds, disclosed semantic differences and known faults. This exact copy has not been rebuilt in one run; most audits are by AI, and mathematicians have not refereed the proofs.","zh-CN":"12 月 23 日公告和固定 README 介绍 1819 项已证明结果及 421 组里程碑；其中 380 组完全证明，另 34 组含未证猜想，AI 辅助定义审计称 412 组完成，并非均已证明。源码报告 7700 万行、已检查结果使用标准公理、分布式构建，并公开语义差异与已知缺陷。该发布版本尚未单次完整重建；多数审计由 AI 执行，数学家尚未评审证明。"}
+why_it_matters: {"en":"Definition fidelity and adversarial review are crucial for reliable reuse of AI-generated formal mathematics; the release makes both workflows and limitations inspectable.","zh-CN":"定义忠实性与对抗式审查对 AI 形式数学的可靠复用至关重要；发布使流程及其局限可接受检查。"}
+ai_role: {"level":"human_ai_collaboration","description":{"en":"Claude agent teams wrote Lean and performed most audits and English readbacks, per the maintainers.","zh-CN":"据维护者，Claude 智能体团队编写 Lean，并执行多数审计和英文反译。"}}
+human_contribution: {"description":{"en":"Jordan led mathematical direction and auditing; Longpre, Beaudry, Afkhami-Jeddi, Peng and collaborators led engineering or expert guidance, as specified in the README.","zh-CN":"据 README，Jordan 负责数学方向与审计；Longpre、Beaudry、Afkhami-Jeddi、Peng 等合作者承担工程或专家指导。"}}
+systems: ["claude","lean","mathlib"]
+organizations: ["anthropic"]
+people: ["david-jordan"]
+problems: ["quantum-topology","geometric-langlands"]
+methods: ["ai-assisted-formalization","formal-verification"]
+verification: {"evidence_level":"E3","status":"under_verification","formal_assurance":"machine_checked","history":[{"date":"2026-12-23","status":"under_verification","evidence_level":"E3","note":{"en":"Maintainers report distributed builds and axiom checks; no single full rebuild of the published copy or independent semantic review is established.","zh-CN":"维护者报告分布式构建和公理检查；尚未确认发布版本的单次完整重建或独立语义审查。"}}]}
+sources: [{"id":"qt-announcement","tier":"S2","type":"official_announcement","title":"Tools for building a golden library for all of mathematics","url":"https://www.anthropic.com/research/tools-for-a-golden-library","primary":true,"published_date":"2026-12-23","accessed_at":"2026-12-27"},{"id":"qt-source","tier":"S1","type":"formal_artifact","title":"Quantum topology in Lean","url":"https://github.com/formal-math-library/quantum-topology/tree/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf","primary":true,"published_date":null,"accessed_at":"2026-12-27"}]
+artifacts: [{"id":"qt-library","kind":"proof","title":"Quantum topology Lean library and audits","url":"https://github.com/formal-math-library/quantum-topology/tree/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf"}]
+relationships: {"predecessors":[],"successors":[],"related":[]}
+timeline: {"featured":false,"significance":"primary"}
+tags: ["lean","quantum-topology","formalization"]
+editorial: {"created_at":"2026-12-27","last_reviewed":"2026-12-27","reviewers":[]}
+corrections: []
